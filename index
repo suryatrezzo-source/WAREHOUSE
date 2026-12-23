@@ -1118,7 +1118,7 @@
                 <h1 class="brand-title">STOCK OPNAME</h1>
                 <span id="headerPeriodBadge" class="period-badge">Desember 2026</span>
               </div>
-              <p id="headerPeriodSub" class="brand-sub">Periode: 1–31 Des 2026 • <span class="today-text">Hari Ini: Rabu, 23 Des 2026</span></p>
+              <p id="headerPeriodSub" class="brand-sub">PeriodE: 1–31 Des 2026 • <span class="today-text">Hari Ini: Rabu, 23 Des 2026</span></p>
             </div>
           </div>
 
