@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -1650,6 +1651,52 @@
           <input type="file" id="inputRestoreJSON" accept=".json,application/json" style="display:none;" />
         </div>
 
+        <!-- 2B. Database Online (GitHub Sync) -->
+        <div class="settings-section">
+          <div class="settings-section-title">Database Online (GitHub Sync)</div>
+          <p style="font-size:0.76rem;color:var(--muted);">Simpan dan sinkronkan seluruh kategori, pengaturan, dan periode ke repository GitHub Anda via REST API (<code>GET/PUT Contents</code>).</p>
+          <div class="grid-2">
+            <div class="field">
+              <label for="ghOwner">Username / Owner GitHub</label>
+              <input type="text" id="ghOwner" class="input" placeholder="misal: suryolabs" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="ghRepo">Nama Repository</label>
+              <input type="text" id="ghRepo" class="input" placeholder="misal: stock-opname-db" autocomplete="off" />
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="ghBranch">Branch</label>
+              <input type="text" id="ghBranch" class="input" value="main" placeholder="main" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="ghPath">Path File JSON</label>
+              <input type="text" id="ghPath" class="input" value="stock-opname-data.json" placeholder="stock-opname-data.json" autocomplete="off" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="ghToken">Personal Access Token (PAT)</label>
+            <div style="display:flex;gap:6px;align-items:center;">
+              <input type="password" id="ghToken" class="input" style="flex:1;" placeholder="ghp_xxxxxxxxxxxx atau github_pat_xxxx" autocomplete="off" />
+              <button type="button" id="btnToggleGhToken" class="btn btn-sm" style="flex-shrink:0;">Lihat</button>
+            </div>
+          </div>
+          <label style="display:flex;align-items:center;gap:8px;font-size:0.8rem;font-weight:600;cursor:pointer;">
+            <input type="checkbox" id="ghAutoSync" style="width:16px;height:16px;accent-color:var(--primary);" />
+            Auto-Sync ke GitHub saat data berubah (debounce 2 detik)
+          </label>
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:0.76rem;">
+            <span id="ghStatusDot" style="width:9px;height:9px;border-radius:999px;background:#94a3b8;flex-shrink:0;display:inline-block;"></span>
+            <span id="ghStatusText" style="color:var(--muted);font-weight:600;">Belum terkonfigurasi.</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" id="btnSaveGhConfig" class="btn" style="flex:1;min-width:130px;">Simpan Konfigurasi</button>
+            <button type="button" id="btnGhPush" class="btn btn-primary" style="flex:1;min-width:130px;">Upload ke GitHub (Push)</button>
+            <button type="button" id="btnGhPull" class="btn btn-amber" style="flex:1;min-width:130px;">Ambil dari GitHub (Pull)</button>
+          </div>
+        </div>
+
         <!-- 3. Manajemen Data & Reset -->
         <div class="settings-section">
           <div class="settings-section-title">3. Manajemen Data &amp; Reset</div>
@@ -1858,6 +1905,7 @@
       ];
       var CATEGORIES_KEY = 'Stock_opname_v14_categories';
       var SETTINGS_KEY = 'Stock_opname_v14_settings';
+      var GITHUB_KEY = 'Stock_opname_v14_github';
       var TITLE_COLOR_PRESETS = {
         'default': null,
         'royal-indigo': 'linear-gradient(90deg, #4f46e5, #06b6d4)',
@@ -1903,6 +1951,19 @@
       var currentCSVFilename = 'Stock-Opname-Rumi.csv';
       var currentReportHTML = '';
       var currentReportFilename = 'Laporan-Stock-Opname.html';
+      var githubConfig = {
+        owner: '',
+        repo: '',
+        branch: 'main',
+        path: 'stock-opname-data.json',
+        token: '',
+        autoSync: false,
+        lastSync: '',
+        lastStatus: 'idle',
+        lastMessage: 'Belum terkonfigurasi.'
+      };
+      var ghAutoSyncTimer = null;
+      var ghSyncBusy = false;
       // 243 produk lengkap dari sheet IN_September2026 (3)
       const SEED_PRODUCTS = [
         ["1", "Mie Ramen Reguler ( 85gr )", "Bahan Baku", "Pcs"],
@@ -2360,6 +2421,311 @@
 
       function saveCurrent() {
         savePeriodData(currentYear, currentMonth, products);
+        scheduleGitHubAutoSync();
+      }
+
+      // ==================== GITHUB ONLINE DATABASE SYNC ====================
+      function utf8ToBase64(str) {
+        try {
+          var bytes = new TextEncoder().encode(String(str));
+          var bin = '';
+          for (var i = 0; i < bytes.length; i++) {
+            bin += String.fromCharCode(bytes[i]);
+          }
+          return btoa(bin);
+        } catch (e) {
+          return btoa(unescape(encodeURIComponent(String(str))));
+        }
+      }
+
+      function base64ToUtf8(b64) {
+        var clean = String(b64 || '').replace(/\s+/g, '');
+        try {
+          var bin = atob(clean);
+          var bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) {
+            bytes[i] = bin.charCodeAt(i);
+          }
+          return new TextDecoder().decode(bytes);
+        } catch (e) {
+          return decodeURIComponent(escape(atob(clean)));
+        }
+      }
+
+      function loadGitHubConfig() {
+        try {
+          var raw = localStorage.getItem(GITHUB_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              return {
+                owner: String(parsed.owner || '').trim(),
+                repo: String(parsed.repo || '').trim(),
+                branch: String(parsed.branch || 'main').trim() || 'main',
+                path: String(parsed.path || 'stock-opname-data.json').trim().replace(/^\/+/, '') || 'stock-opname-data.json',
+                token: String(parsed.token || '').trim(),
+                autoSync: Boolean(parsed.autoSync),
+                lastSync: String(parsed.lastSync || ''),
+                lastStatus: String(parsed.lastStatus || 'idle'),
+                lastMessage: String(parsed.lastMessage || 'Belum terkonfigurasi.')
+              };
+            }
+          }
+        } catch (e) {
+          console.error('Gagal memuat konfigurasi GitHub:', e);
+        }
+        return {
+          owner: '',
+          repo: '',
+          branch: 'main',
+          path: 'stock-opname-data.json',
+          token: '',
+          autoSync: false,
+          lastSync: '',
+          lastStatus: 'idle',
+          lastMessage: 'Belum terkonfigurasi.'
+        };
+      }
+
+      function saveGitHubConfig(cfg) {
+        githubConfig = {
+          owner: String(cfg.owner != null ? cfg.owner : githubConfig.owner).trim(),
+          repo: String(cfg.repo != null ? cfg.repo : githubConfig.repo).trim(),
+          branch: String(cfg.branch != null ? cfg.branch : githubConfig.branch).trim() || 'main',
+          path: String(cfg.path != null ? cfg.path : githubConfig.path).trim().replace(/^\/+/, '') || 'stock-opname-data.json',
+          token: String(cfg.token != null ? cfg.token : githubConfig.token).trim(),
+          autoSync: cfg.autoSync != null ? Boolean(cfg.autoSync) : Boolean(githubConfig.autoSync),
+          lastSync: cfg.lastSync != null ? String(cfg.lastSync) : String(githubConfig.lastSync || ''),
+          lastStatus: cfg.lastStatus != null ? String(cfg.lastStatus) : String(githubConfig.lastStatus || 'idle'),
+          lastMessage: cfg.lastMessage != null ? String(cfg.lastMessage) : String(githubConfig.lastMessage || '')
+        };
+        try {
+          localStorage.setItem(GITHUB_KEY, JSON.stringify(githubConfig));
+        } catch (e) {
+          console.error('Gagal menyimpan konfigurasi GitHub:', e);
+        }
+      }
+
+      function setGitHubStatus(status, message, syncTime) {
+        var color = '#94a3b8';
+        if (status === 'ok') color = '#059669';
+        else if (status === 'syncing') color = '#d97706';
+        else if (status === 'error') color = '#dc2626';
+        githubConfig.lastStatus = status;
+        githubConfig.lastMessage = message;
+        if (syncTime) githubConfig.lastSync = syncTime;
+        saveGitHubConfig(githubConfig);
+        var dot = $('ghStatusDot');
+        var txt = $('ghStatusText');
+        if (dot) dot.style.background = color;
+        if (txt) {
+          txt.textContent = message + (githubConfig.lastSync ? ' • Terakhir: ' + githubConfig.lastSync : '');
+          txt.style.color = status === 'error' ? '#dc2626' : (status === 'ok' ? '#059669' : 'var(--muted)');
+        }
+      }
+
+      function populateGitHubModalUI() {
+        if ($('ghOwner')) $('ghOwner').value = githubConfig.owner;
+        if ($('ghRepo')) $('ghRepo').value = githubConfig.repo;
+        if ($('ghBranch')) $('ghBranch').value = githubConfig.branch || 'main';
+        if ($('ghPath')) $('ghPath').value = githubConfig.path || 'stock-opname-data.json';
+        if ($('ghToken')) $('ghToken').value = githubConfig.token;
+        if ($('ghAutoSync')) $('ghAutoSync').checked = Boolean(githubConfig.autoSync);
+        setGitHubStatus(githubConfig.lastStatus || 'idle', githubConfig.lastMessage || 'Belum terkonfigurasi.');
+      }
+
+      function readGitHubInputsToConfig() {
+        saveGitHubConfig({
+          owner: $('ghOwner') ? $('ghOwner').value : githubConfig.owner,
+          repo: $('ghRepo') ? $('ghRepo').value : githubConfig.repo,
+          branch: $('ghBranch') ? $('ghBranch').value : githubConfig.branch,
+          path: $('ghPath') ? $('ghPath').value : githubConfig.path,
+          token: $('ghToken') ? $('ghToken').value : githubConfig.token,
+          autoSync: $('ghAutoSync') ? $('ghAutoSync').checked : githubConfig.autoSync
+        });
+      }
+
+      function isGitHubConfigured() {
+        return Boolean(githubConfig.owner && githubConfig.repo && githubConfig.token && githubConfig.path);
+      }
+
+      function getGitHubApiUrl() {
+        var encodedPath = githubConfig.path.split('/').map(function (seg) {
+          return encodeURIComponent(seg);
+        }).join('/');
+        return 'https://api.github.com/repos/' + encodeURIComponent(githubConfig.owner) + '/' + encodeURIComponent(githubConfig.repo) + '/contents/' + encodedPath;
+      }
+
+      function getGitHubHeaders() {
+        return {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': 'Bearer ' + githubConfig.token,
+          'Content-Type': 'application/json'
+        };
+      }
+
+      function buildBackupPayload() {
+        var backup = {
+          version: 'Stock_opname_v14',
+          exportedAt: new Date().toISOString(),
+          settings: appSettings,
+          categories: CATEGORIES,
+          periods: {}
+        };
+        try {
+          for (var i = 0; i < localStorage.length; i++) {
+            var k = localStorage.key(i);
+            if (k && k.indexOf('Stock_opname_v14_') === 0 && k !== CATEGORIES_KEY && k !== SETTINGS_KEY && k !== GITHUB_KEY) {
+              backup.periods[k] = JSON.parse(localStorage.getItem(k) || '[]');
+            }
+          }
+        } catch (e) {
+          console.error('Gagal mengumpulkan data backup:', e);
+        }
+        return backup;
+      }
+
+      function formatNowTime() {
+        try {
+          var d = new Date();
+          return d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        } catch (e) {
+          return new Date().toISOString();
+        }
+      }
+
+      function describeGitHubHttpError(status) {
+        if (status === 401) return 'HTTP 401: Token (PAT) tidak valid atau kedaluwarsa.';
+        if (status === 403) return 'HTTP 403: Akses ditolak. Pastikan PAT memiliki izin Contents (Read & Write).';
+        if (status === 404) return 'HTTP 404: Repository, branch, atau file tidak ditemukan.';
+        if (status === 409) return 'HTTP 409: Konflik SHA file di GitHub. Silakan coba Upload ulang.';
+        return 'HTTP ' + status + ': Gagal terhubung ke GitHub API.';
+      }
+
+      function pushToGitHub(isAuto) {
+        if (!isGitHubConfigured()) {
+          if (!isAuto) {
+            setGitHubStatus('error', 'Lengkapi Username, Repository, Path File, dan Token (PAT).');
+            showToast('Lengkapi konfigurasi GitHub terlebih dahulu.', true);
+          }
+          return;
+        }
+        if (ghSyncBusy) return;
+        ghSyncBusy = true;
+        setGitHubStatus('syncing', isAuto ? 'Auto-sync ke GitHub...' : 'Mengunggah data ke GitHub...');
+
+        var baseUrl = getGitHubApiUrl();
+        var branchParam = '?ref=' + encodeURIComponent(githubConfig.branch || 'main');
+        var headers = getGitHubHeaders();
+
+        fetch(baseUrl + branchParam, { method: 'GET', headers: headers })
+          .then(function (res) {
+            if (res.status === 404) return { sha: null };
+            if (!res.ok) throw new Error(describeGitHubHttpError(res.status));
+            return res.json();
+          })
+          .then(function (meta) {
+            var payloadStr = JSON.stringify(buildBackupPayload(), null, 2);
+            var body = {
+              message: 'Sync Stock Opname (' + new Date().toISOString() + ')',
+              content: utf8ToBase64(payloadStr),
+              branch: githubConfig.branch || 'main'
+            };
+            if (meta && meta.sha) body.sha = meta.sha;
+            return fetch(baseUrl, {
+              method: 'PUT',
+              headers: headers,
+              body: JSON.stringify(body)
+            });
+          })
+          .then(function (putRes) {
+            if (!putRes.ok) throw new Error(describeGitHubHttpError(putRes.status));
+            return putRes.json();
+          })
+          .then(function () {
+            var t = formatNowTime();
+            setGitHubStatus('ok', 'Berhasil Upload (Push) ke GitHub', t);
+            if (!isAuto) showToast('Data berhasil diunggah ke GitHub!');
+          })
+          .catch(function (err) {
+            var msg = (err && err.message) ? err.message : 'Gagal terhubung ke GitHub.';
+            setGitHubStatus('error', msg);
+            if (!isAuto) showToast(msg, true);
+          })
+          .finally(function () {
+            ghSyncBusy = false;
+          });
+      }
+
+      function pullFromGitHub() {
+        if (!isGitHubConfigured()) {
+          setGitHubStatus('error', 'Lengkapi Username, Repository, Path File, dan Token (PAT).');
+          showToast('Lengkapi konfigurasi GitHub terlebih dahulu.', true);
+          return;
+        }
+        if (ghSyncBusy) return;
+        ghSyncBusy = true;
+        setGitHubStatus('syncing', 'Mengambil data dari GitHub...');
+
+        var url = getGitHubApiUrl() + '?ref=' + encodeURIComponent(githubConfig.branch || 'main');
+        fetch(url, { method: 'GET', headers: getGitHubHeaders() })
+          .then(function (res) {
+            if (!res.ok) throw new Error(describeGitHubHttpError(res.status));
+            return res.json();
+          })
+          .then(function (data) {
+            if (!data || !data.content) {
+              throw new Error('File JSON di GitHub kosong atau tidak valid.');
+            }
+            var decoded = base64ToUtf8(data.content);
+            var parsed = JSON.parse(decoded);
+            if (parsed.settings && typeof parsed.settings === 'object') {
+              saveSettings(parsed.settings);
+              applySettings();
+            }
+            if (Array.isArray(parsed.categories) && parsed.categories.length > 0) {
+              var restoredCats = [];
+              for (var ci = 0; ci < parsed.categories.length; ci++) {
+                var cname = String(parsed.categories[ci] || '').trim();
+                if (cname && restoredCats.indexOf(cname) === -1) restoredCats.push(cname);
+              }
+              if (restoredCats.length > 0) {
+                CATEGORIES = restoredCats;
+                saveCategories(CATEGORIES);
+              }
+            }
+            if (parsed.periods && typeof parsed.periods === 'object') {
+              var pKeys = Object.keys(parsed.periods);
+              for (var pk = 0; pk < pKeys.length; pk++) {
+                var keyName = pKeys[pk];
+                if (keyName.indexOf('Stock_opname_v14_') === 0 && Array.isArray(parsed.periods[keyName])) {
+                  localStorage.setItem(keyName, JSON.stringify(parsed.periods[keyName]));
+                }
+              }
+            }
+            products = loadPeriodData(currentYear, currentMonth);
+            populateCategoryDropdowns();
+            renderAll();
+            refreshSettingsModalInfo();
+            setGitHubStatus('ok', 'Berhasil Ambil (Pull) dari GitHub', formatNowTime());
+            showToast('Data berhasil diambil dari GitHub!');
+          })
+          .catch(function (err) {
+            var msg = (err && err.message) ? err.message : 'Gagal mengambil data dari GitHub.';
+            setGitHubStatus('error', msg);
+            showToast(msg, true);
+          })
+          .finally(function () {
+            ghSyncBusy = false;
+          });
+      }
+
+      function scheduleGitHubAutoSync() {
+        if (!githubConfig.autoSync || !isGitHubConfigured()) return;
+        if (ghAutoSyncTimer) clearTimeout(ghAutoSyncTimer);
+        ghAutoSyncTimer = setTimeout(function () {
+          pushToGitHub(true);
+        }, 2000);
       }
 
       function loadSettings() {
@@ -2495,6 +2861,7 @@
         $('settingDensity').value = appSettings.density;
         $('btnToggleTheme').textContent = appSettings.theme === 'dark' ? 'Gelap (Aktif)' : 'Terang (Aktif)';
         updateTitleColorUI();
+        populateGitHubModalUI();
         $('settingInfoStorageKey').textContent = getStorageKey(currentYear, currentMonth);
         $('settingInfoProductCount').textContent = products.length + ' produk';
         $('confirmResetAllItems').classList.remove('open');
@@ -3517,28 +3884,56 @@
 
         // Backup JSON
         $('btnBackupJSON').addEventListener('click', function () {
-          var backup = {
-            version: 'Stock_opname_v14',
-            exportedAt: new Date().toISOString(),
-            settings: appSettings,
-            categories: CATEGORIES,
-            periods: {}
-          };
-          try {
-            for (var i = 0; i < localStorage.length; i++) {
-              var k = localStorage.key(i);
-              if (k && k.indexOf('Stock_opname_v14_') === 0 && k !== CATEGORIES_KEY && k !== SETTINGS_KEY) {
-                backup.periods[k] = JSON.parse(localStorage.getItem(k) || '[]');
-              }
-            }
-          } catch (e) {
-            console.error('Gagal mengumpulkan data backup:', e);
-          }
+          var backup = buildBackupPayload();
           var fname = 'Backup-Stock-Opname-' + currentYear + '-' + (currentMonth < 10 ? '0' + currentMonth : currentMonth) + '.json';
           var ok = triggerDataDownload(fname, 'application/json;charset=utf-8', JSON.stringify(backup, null, 2));
           if (ok) showToast('Backup JSON berhasil diunduh.');
           else showToast('Gagal mengunduh file backup.', true);
         });
+
+        // GitHub Database Online Sync
+        if ($('btnToggleGhToken')) {
+          $('btnToggleGhToken').addEventListener('click', function () {
+            var inp = $('ghToken');
+            if (!inp) return;
+            if (inp.type === 'password') {
+              inp.type = 'text';
+              this.textContent = 'Sembunyi';
+            } else {
+              inp.type = 'password';
+              this.textContent = 'Lihat';
+            }
+          });
+        }
+        if ($('btnSaveGhConfig')) {
+          $('btnSaveGhConfig').addEventListener('click', function () {
+            readGitHubInputsToConfig();
+            if (isGitHubConfigured()) {
+              setGitHubStatus('ok', 'Konfigurasi GitHub tersimpan.');
+              showToast('Konfigurasi GitHub berhasil disimpan.');
+            } else {
+              setGitHubStatus('idle', 'Belum lengkap. Isi Owner, Repo, Path, dan PAT.');
+              showToast('Konfigurasi disimpan (belum lengkap).', true);
+            }
+          });
+        }
+        if ($('ghAutoSync')) {
+          $('ghAutoSync').addEventListener('change', function () {
+            readGitHubInputsToConfig();
+          });
+        }
+        if ($('btnGhPush')) {
+          $('btnGhPush').addEventListener('click', function () {
+            readGitHubInputsToConfig();
+            pushToGitHub(false);
+          });
+        }
+        if ($('btnGhPull')) {
+          $('btnGhPull').addEventListener('click', function () {
+            readGitHubInputsToConfig();
+            pullFromGitHub();
+          });
+        }
 
         // Restore JSON
         $('btnTriggerRestoreJSON').addEventListener('click', function () {
@@ -4098,6 +4493,7 @@
 
       function initApp() {
         appSettings = loadSettings();
+        githubConfig = loadGitHubConfig();
         applySettings();
         CATEGORIES = loadCategories();
         populatePeriodDropdowns();
@@ -4116,3 +4512,4 @@
   </script>
 </body>
 </html>
+```
