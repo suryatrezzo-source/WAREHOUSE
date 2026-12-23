@@ -1,0 +1,2457 @@
+{
+  "version": "v14.0",
+  "prefix": "Stock_opname_v14_",
+  "updatedAt": "2026-12-23T22:53:00+07:00",
+  "categories": [
+    "Bahan Baku",
+    "Operasional & Kebersihan",
+    "Packaging",
+    "Premix Bumbu",
+    "sticker",
+    "Stock Outlet",
+    "Stock Pendukung"
+  ],
+  "settings": {
+    "appTitle": "Stock Opname",
+    "theme": "light",
+    "density": "normal",
+    "titleColorPreset": "default",
+    "titleCustomColor": "#1e293b",
+    "titleAnimated": false,
+    "titleShadow": "none"
+  },
+  "periods": {
+    "2026_12": [
+      {
+        "id": "p_1",
+        "no": "1",
+        "name": "Mie Ramen Reguler ( 85gr )",
+        "category": "Bahan Baku",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_2",
+        "no": "2",
+        "name": "Mie Ramen Small ( 60gr )",
+        "category": "Bahan Baku",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_3",
+        "no": "3",
+        "name": "Mie Nissin Carbonara ( 81gr )",
+        "category": "Bahan Baku",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_4",
+        "no": "4",
+        "name": "Mie Nissin Torikara ( 76gr )",
+        "category": "Bahan Baku",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_5",
+        "no": "5",
+        "name": "Bawang Bombay",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_6",
+        "no": "6",
+        "name": "Bawang Putih Chop",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_7",
+        "no": "7",
+        "name": "Negi/Daun Bawang",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_8",
+        "no": "8",
+        "name": "Jamur Kuping",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_9",
+        "no": "9",
+        "name": "Jamur Shitake",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_10",
+        "no": "10",
+        "name": "Jahe Gajah Chop",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_11",
+        "no": "11",
+        "name": "Wortel",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_12",
+        "no": "12",
+        "name": "Kentang",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_13",
+        "no": "13",
+        "name": "Sawi Putih",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_14",
+        "no": "14",
+        "name": "Tahu Putih",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_15",
+        "no": "15",
+        "name": "Cabai Rawit",
+        "category": "Bahan Baku",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_16",
+        "no": "16",
+        "name": "Telur Omega 3",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_17",
+        "no": "17",
+        "name": "Jamur Champignon / Kancing",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_18",
+        "no": "18",
+        "name": "Bahan Gold Stock RAW",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_19",
+        "no": "19",
+        "name": "Bahan Kin Stock RAW",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_20",
+        "no": "20",
+        "name": "Ayam Fillet - Tori Chashu",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_21",
+        "no": "21",
+        "name": "Ayam Giling",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_22",
+        "no": "22",
+        "name": "Ayam Giling",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_23",
+        "no": "23",
+        "name": "Ayam Giling",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_24",
+        "no": "24",
+        "name": "Ayam Cincang Mix pack",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_25",
+        "no": "25",
+        "name": "Kulit Ayam ( Niniku )",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_26",
+        "no": "26",
+        "name": "Tetelan sapi",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_27",
+        "no": "28",
+        "name": "Shortplate Beef",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_28",
+        "no": "29",
+        "name": "Brisket Beef / Topside",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_29",
+        "no": "30",
+        "name": "Hambago Dumpling",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_30",
+        "no": "31",
+        "name": "Gyoza Skin / Kulit Gyoza (500gr)",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_31",
+        "no": "32",
+        "name": "Premium Dumpling Skin (500gr)",
+        "category": "Bahan Baku",
+        "unit": "Gram",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_32",
+        "no": "33",
+        "name": "Amaizupai",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_33",
+        "no": "34",
+        "name": "Based Mentai",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_34",
+        "no": "35",
+        "name": "Based Tori Dampling (pack mini)",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_35",
+        "no": "36",
+        "name": "Based Wagyu Dampling",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_36",
+        "no": "37",
+        "name": "Mayonaise Mamasuka",
+        "category": "Bahan Baku",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_37",
+        "no": "38",
+        "name": "Minyak Goreng",
+        "category": "Bahan Baku",
+        "unit": "Liter",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_38",
+        "no": "43",
+        "name": "Premix Tori Baitan Soup",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_39",
+        "no": "44",
+        "name": "Premix Tori Chashu",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_40",
+        "no": "45",
+        "name": "Premix Tori Shumai",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_41",
+        "no": "46",
+        "name": "Premix Tam-Tam",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_42",
+        "no": "47",
+        "name": "Premix KCT",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_43",
+        "no": "48",
+        "name": "Premix Aburakawa",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_44",
+        "no": "49",
+        "name": "Premix Amai Shoyu",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_45",
+        "no": "50",
+        "name": "Premix Ayam Cincang Sauce Jepang",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_46",
+        "no": "51",
+        "name": "Premix BSK",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_47",
+        "no": "52",
+        "name": "Premix BSP",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_48",
+        "no": "53",
+        "name": "Premix BSS",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_49",
+        "no": "54",
+        "name": "Premix Curry",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_50",
+        "no": "55",
+        "name": "Premix Cream Ramen",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_51",
+        "no": "56",
+        "name": "Premix Cream Kin Kakushi",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_52",
+        "no": "57",
+        "name": "Premix Donburi Soup",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_53",
+        "no": "58",
+        "name": "Premix Kin Gyoza",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_54",
+        "no": "59",
+        "name": "Premix MTR",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_55",
+        "no": "60",
+        "name": "Premix Niniku",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_56",
+        "no": "61",
+        "name": "Premix Jouzu Sauce",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_57",
+        "no": "62",
+        "name": "Premix Gyoza + Liquid",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_58",
+        "no": "63",
+        "name": "Premix BSP Gyoza 2",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_59",
+        "no": "64",
+        "name": "Premix Silk Pudding Milk",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_60",
+        "no": "65",
+        "name": "Premix Shoyu Nitamago",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_61",
+        "no": "66",
+        "name": "Premix Shoyu Soup",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_62",
+        "no": "67",
+        "name": "Premix Soboro",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_63",
+        "no": "68",
+        "name": "Premix Tar-Tar",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_64",
+        "no": "69",
+        "name": "Premix Tare Sauce ( Omakase )",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_65",
+        "no": "70",
+        "name": "Premix Truffle Sauce",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_66",
+        "no": "71",
+        "name": "Premix Truffle Paste",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_67",
+        "no": "72",
+        "name": "Premix Sauce Tako",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_68",
+        "no": "73",
+        "name": "BB SD - Serbaguna",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_69",
+        "no": "74",
+        "name": "BB PD - ( Double Rub : BB powder )",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_70",
+        "no": "75",
+        "name": "BB Putih Rub Tori Chashu",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_71",
+        "no": "76",
+        "name": "Bubuk Papain",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_72",
+        "no": "77",
+        "name": "Brulee Powder",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_73",
+        "no": "78",
+        "name": "Butter",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_74",
+        "no": "79",
+        "name": "Butter Anchor ( 7gr )",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_75",
+        "no": "80",
+        "name": "Bawang Putih Kupas",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_76",
+        "no": "81",
+        "name": "Bawang Putih Chop ( Cup )",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_77",
+        "no": "82",
+        "name": "Katsuobushi Premium",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_78",
+        "no": "83",
+        "name": "Katsuobushi Daikichi",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_79",
+        "no": "84",
+        "name": "Karubi Platter Powder",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_80",
+        "no": "85",
+        "name": "Merica Ladaku",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_81",
+        "no": "86",
+        "name": "Garlic Chili Oil",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_82",
+        "no": "87",
+        "name": "Tam-Tam Oil",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_83",
+        "no": "88",
+        "name": "Truffle Oil",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_84",
+        "no": "89",
+        "name": "Truflle Spray",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_85",
+        "no": "90",
+        "name": "Tuile Powder (isi 4)",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_86",
+        "no": "91",
+        "name": "Togarashi",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_87",
+        "no": "92",
+        "name": "TROB Powder",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_88",
+        "no": "93",
+        "name": "Tepung Gyuniku",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_89",
+        "no": "94",
+        "name": "Shirogane Sauce",
+        "category": "Premix Bumbu",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_90",
+        "no": "96",
+        "name": "Gold Stock",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_91",
+        "no": "97",
+        "name": "Kin Stock",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_92",
+        "no": "98",
+        "name": "Kaldu Jamur",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_93",
+        "no": "99",
+        "name": "Jamur Shiitake Basah",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_94",
+        "no": "100",
+        "name": "Jamur Kuping Basah",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_95",
+        "no": "101",
+        "name": "Tori Chashu Marinade",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_96",
+        "no": "102",
+        "name": "Tori Gyoza",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_97",
+        "no": "103",
+        "name": "Tori Shumai",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_98",
+        "no": "104",
+        "name": "Tori Baitan Soup",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_99",
+        "no": "105",
+        "name": "Tori Baitan Soup ( Truffle )",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_100",
+        "no": "106",
+        "name": "Utsunomia - Kin Gyoza",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_101",
+        "no": "107",
+        "name": "Truffle Sauce",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_102",
+        "no": "108",
+        "name": "Prime Gold Stock",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_103",
+        "no": "109",
+        "name": "Prime Gold Stock Mini",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_104",
+        "no": "110",
+        "name": "Kin Kakushi Bites",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_105",
+        "no": "111",
+        "name": "Kin Aburakawa Pack",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_106",
+        "no": "112",
+        "name": "Kin Gyoza Mini",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_107",
+        "no": "113",
+        "name": "Kuro Moyasu Stock ( 1500ml )",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_108",
+        "no": "114",
+        "name": "Kuro Moyasu Stock ( 150ml )",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_109",
+        "no": "115",
+        "name": "Based Stock Curry",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_110",
+        "no": "116",
+        "name": "Based Stock Ramen",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_111",
+        "no": "117",
+        "name": "Based Stock Shoyu",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_112",
+        "no": "118",
+        "name": "Potato Stick",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_113",
+        "no": "119",
+        "name": "Potato Shoestring",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_114",
+        "no": "120",
+        "name": "Sweet Corn Frozen",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_115",
+        "no": "121",
+        "name": "Gyubaraniku",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_116",
+        "no": "122",
+        "name": "Gyuniku",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_117",
+        "no": "123",
+        "name": "Karubi Beef",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_118",
+        "no": "124",
+        "name": "Tam-Tam",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_119",
+        "no": "125",
+        "name": "Karai Chili Tam-Tam",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_120",
+        "no": "126",
+        "name": "Nitamago",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_121",
+        "no": "127",
+        "name": "Tokyo Tori",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_122",
+        "no": "128",
+        "name": "Soboro Tori",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_123",
+        "no": "129",
+        "name": "Niniku Paste ( Secret Oil )",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_124",
+        "no": "130",
+        "name": "Miso Tare Glaze",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_125",
+        "no": "131",
+        "name": "Tar-Tar Sauce",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_126",
+        "no": "132",
+        "name": "Nori Cacah",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_127",
+        "no": "133",
+        "name": "Nori Tabur",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_128",
+        "no": "134",
+        "name": "Sauce Tako",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_129",
+        "no": "135",
+        "name": "Secret Cream - 500ml",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_130",
+        "no": "136",
+        "name": "Shoyu Kiwami Soup",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_131",
+        "no": "137",
+        "name": "Kogane No Itadaki Soup",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_132",
+        "no": "138",
+        "name": "Wagyu Tofu (isi 10)",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_133",
+        "no": "139",
+        "name": "White Sesame",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_134",
+        "no": "140",
+        "name": "Mushroom Stock",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_135",
+        "no": "141",
+        "name": "Mayonaise - 500ml",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_136",
+        "no": "142",
+        "name": "Silk Pudding Milk",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_137",
+        "no": "143",
+        "name": "Kimochi Pudding Milk",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_138",
+        "no": "144",
+        "name": "Amai Shoyu",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_139",
+        "no": "145",
+        "name": "Gyoza Oil",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_140",
+        "no": "146",
+        "name": "Golden Shoyu (pack mini)",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_141",
+        "no": "147",
+        "name": "Honey Vinegar (pack mini)",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_142",
+        "no": "148",
+        "name": "Karami Sauce",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_143",
+        "no": "149",
+        "name": "Keju Melted",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_144",
+        "no": "150",
+        "name": "Kinako Powder",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_145",
+        "no": "151",
+        "name": "Mentai Sauce",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_146",
+        "no": "152",
+        "name": "Niniku Sosu",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_147",
+        "no": "153",
+        "name": "Tepung Kremes",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_148",
+        "no": "154",
+        "name": "Tepung Omelet",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_149",
+        "no": "155",
+        "name": "Gold Flakes",
+        "category": "Stock Outlet",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_150",
+        "no": "154",
+        "name": "Soda Mizu",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_151",
+        "no": "155",
+        "name": "Orenji Syrup",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_152",
+        "no": "156",
+        "name": "Ichigo Syrup",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_153",
+        "no": "157",
+        "name": "Raichi Syrup",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_154",
+        "no": "158",
+        "name": "Gum Syrup",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_155",
+        "no": "159",
+        "name": "Ocha Tea",
+        "category": "Stock Pendukung",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_156",
+        "no": "161",
+        "name": "Alumunium Foil",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_157",
+        "no": "162",
+        "name": "Alumunium Pack ( XL ) AL BX 5600",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_158",
+        "no": "163",
+        "name": "Alumunium Pack AL BX 4381",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_159",
+        "no": "164",
+        "name": "Tutup Alumunium Pack AL AX 350",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_160",
+        "no": "165",
+        "name": "Botol Tori Baitan  Soup",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_161",
+        "no": "166",
+        "name": "Box Eco 20*20 ( Paxel )",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_162",
+        "no": "167",
+        "name": "Box Gold 10*20 Originaru",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_163",
+        "no": "168",
+        "name": "Bubble Wrap",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_164",
+        "no": "169",
+        "name": "Cover Sumpit & sendok",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_165",
+        "no": "170",
+        "name": "Cup Pudding 200ml",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_166",
+        "no": "171",
+        "name": "Cup Sauce Klir 35ml",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_167",
+        "no": "172",
+        "name": "Cup Sauce Mika - Kecil",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_168",
+        "no": "173",
+        "name": "Cup Sauce Mika - Sedang",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_169",
+        "no": "174",
+        "name": "Garpu Plastik Hitam",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_170",
+        "no": "175",
+        "name": "Gelas Cup 10 Oz",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_171",
+        "no": "176",
+        "name": "Greeting Card - Cetak",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_172",
+        "no": "177",
+        "name": "Isi Strapless",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_173",
+        "no": "178",
+        "name": "Kartu \"How To Eat\"/\"Post Ramen Series\"",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_174",
+        "no": "179",
+        "name": "Kresek Putih Besar",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_175",
+        "no": "180",
+        "name": "Kresek Putih Kecil",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_176",
+        "no": "181",
+        "name": "Kresek Putih Sedang",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_177",
+        "no": "182",
+        "name": "Lakban Besar",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_178",
+        "no": "183",
+        "name": "Lakban Kecil",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_179",
+        "no": "184",
+        "name": "Lunch Box L Brown Aldo 290",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_180",
+        "no": "185",
+        "name": "Lunch Box S Brown Aldo 290",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_181",
+        "no": "186",
+        "name": "Mangkok Plastik + Ttup ( Dlm kota )",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_182",
+        "no": "187",
+        "name": "Mangkok Plastik + Ttup ( Luar kota )",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_183",
+        "no": "188",
+        "name": "Mika LUX 7C Kecil Pack Nitamago",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_184",
+        "no": "189",
+        "name": "Mika MKP 7L Sedang ( Pack Gyoza )",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_185",
+        "no": "190",
+        "name": "Mika Sedang - Takeaway",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_186",
+        "no": "191",
+        "name": "Nametag Gyozamen Takeaway",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_187",
+        "no": "192",
+        "name": "Paper Box 18*18",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_188",
+        "no": "193",
+        "name": "Paper Tray Eco",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_189",
+        "no": "194",
+        "name": "Paper Tray Eco Mini",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_190",
+        "no": "195",
+        "name": "Piping Bag Besar",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_191",
+        "no": "196",
+        "name": "Plastik BIMA 2kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_192",
+        "no": "197",
+        "name": "Plastik BIMA 3kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_193",
+        "no": "198",
+        "name": "Plastik Ctik 3*4 - Golden Shoyu",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_194",
+        "no": "199",
+        "name": "Plastik Ctik 5*8 - Pack Chives",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_195",
+        "no": "200",
+        "name": "Plastik Ctik 6*10 - Pack Mushroom",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_196",
+        "no": "201",
+        "name": "Plastik HD Boyo 1kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_197",
+        "no": "202",
+        "name": "Plastik HD Boyo 3kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_198",
+        "no": "203",
+        "name": "Plastik OPP Lem 6*20cm",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_199",
+        "no": "204",
+        "name": "Plastik OPP Lem 7*22cm",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_200",
+        "no": "205",
+        "name": "Plastik PE Jerapah 1kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_201",
+        "no": "206",
+        "name": "Plastik PE Jerapah 2kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_202",
+        "no": "207",
+        "name": "Plastik PE Jerapah 3kg",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_203",
+        "no": "208",
+        "name": "Plastik Wrap",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_204",
+        "no": "209",
+        "name": "Rice Wrap",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_205",
+        "no": "210",
+        "name": "Rice Wrap Gyozamen",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_206",
+        "no": "211",
+        "name": "Sabuk Bowl Gyozamen",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_207",
+        "no": "212",
+        "name": "Sarung Tangan Karet",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_208",
+        "no": "213",
+        "name": "Sarung Tangan Plastik",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_209",
+        "no": "214",
+        "name": "Sedotan",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_210",
+        "no": "215",
+        "name": "Sendok Bebek Putih",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_211",
+        "no": "216",
+        "name": "Sendok Plastik Hitam",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_212",
+        "no": "217",
+        "name": "Sendok Plastik Putih",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_213",
+        "no": "218",
+        "name": "Sterofoam Tray KC-5",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_214",
+        "no": "219",
+        "name": "Sumpit Sukawa isi 50pcs",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_215",
+        "no": "220",
+        "name": "Tali Ties",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_216",
+        "no": "221",
+        "name": "Thinwall 500ml",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_217",
+        "no": "222",
+        "name": "Thinwall 650ml",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_218",
+        "no": "223",
+        "name": "Thinwall 750ml",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_219",
+        "no": "224",
+        "name": "Trasbag Besar (50×60)",
+        "category": "Packaging",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_220",
+        "no": "225",
+        "name": "Trasbag Besar (75×100)",
+        "category": "Packaging",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_221",
+        "no": "226",
+        "name": "Trasbag Kecil",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_222",
+        "no": "227",
+        "name": "Trasbag Sedang",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_223",
+        "no": "228",
+        "name": "Tusuk Gigi",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_224",
+        "no": "229",
+        "name": "Thermal EPOS 58mm*30mm ( isi 10pcs )",
+        "category": "Packaging",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_225",
+        "no": "230",
+        "name": "Tissue Napkin Livi",
+        "category": "Packaging",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_226",
+        "no": "231",
+        "name": "Tissue Towel Livi",
+        "category": "Packaging",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_227",
+        "no": "232",
+        "name": "Masker Kitchen",
+        "category": "Packaging",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_228",
+        "no": "232",
+        "name": "Stiker Cup Transparan Kiyoji",
+        "category": "sticker",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_229",
+        "no": "233",
+        "name": "Stiker Botol Tori Baitan Soup ( Luar Kota )",
+        "category": "sticker",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_230",
+        "no": "234",
+        "name": "Stiker Sauce Honey Vinegar Chili  ( btl )",
+        "category": "sticker",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_231",
+        "no": "235",
+        "name": "Stiker Sauce Golen Shoyu ( btl )",
+        "category": "sticker",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_232",
+        "no": "236",
+        "name": "Stiker Kode Produksi",
+        "category": "sticker",
+        "unit": "Pack",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_233",
+        "no": "239",
+        "name": "Cling Refil",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_234",
+        "no": "240",
+        "name": "Galon Air",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_235",
+        "no": "241",
+        "name": "Gas 12kg",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_236",
+        "no": "242",
+        "name": "Gas 5,5kg",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_237",
+        "no": "243",
+        "name": "Gas Kaleng",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_238",
+        "no": "244",
+        "name": "Hand Wash",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_239",
+        "no": "245",
+        "name": "Sabun Cuci Piring",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_240",
+        "no": "246",
+        "name": "Sabun Rinso Cair",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_241",
+        "no": "247",
+        "name": "Wipol",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_242",
+        "no": "248",
+        "name": "Cuka Dixi",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      },
+      {
+        "id": "p_243",
+        "no": "249",
+        "name": "Baking Soda",
+        "category": "Operasional & Kebersihan",
+        "unit": "Pcs",
+        "initialStock": 0,
+        "inDays": {},
+        "outDays": {}
+      }
+    ]
+  }
+}
