@@ -1,9 +1,9 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T00:39:25.919Z",
+  "exportedAt": "2026-12-24T00:40:38.026Z",
   "settings": {
     "appTitle": "WAREHOUSE",
-    "theme": "dark",
+    "theme": "light",
     "density": "normal",
     "titleColorPreset": "default",
     "titleCustomColor": "#4f46e5",
