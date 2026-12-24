@@ -1,11 +1,11 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T06:44:39.179Z",
+  "exportedAt": "2026-12-24T06:46:11.086Z",
   "settings": {
     "appTitle": "Stock Opname",
     "theme": "light",
     "density": "normal",
-    "titleColorPreset": "default",
+    "titleColorPreset": "crimson-rose",
     "titleCustomColor": "#4f46e5",
     "titleAnimated": false,
     "titleShadow": "none"
