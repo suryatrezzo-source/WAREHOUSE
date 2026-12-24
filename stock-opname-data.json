@@ -1,6 +1,6 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T00:36:55.250Z",
+  "exportedAt": "2026-12-24T00:37:21.584Z",
   "settings": {
     "appTitle": "WAREHOUSE",
     "theme": "light",
@@ -30,8 +30,8 @@
         "initialStock": 0,
         "physicalStock": 0,
         "inDays": [
-          130,
-          50,
+          0,
+          0,
           0,
           0,
           0,
@@ -64,7 +64,7 @@
         ],
         "outDays": [
           0,
-          35,
+          0,
           0,
           0,
           0,
@@ -105,7 +105,7 @@
         "initialStock": 0,
         "physicalStock": 0,
         "inDays": [
-          100,
+          0,
           0,
           0,
           0,
