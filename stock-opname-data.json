@@ -1,8 +1,8 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T00:26:46.568Z",
+  "exportedAt": "2026-12-24T00:28:46.012Z",
   "settings": {
-    "appTitle": "Stock Opname",
+    "appTitle": "WAREHOUSE",
     "theme": "light",
     "density": "normal",
     "titleColorPreset": "default",
@@ -64,7 +64,7 @@
         ],
         "outDays": [
           0,
-          0,
+          35,
           0,
           0,
           0,
