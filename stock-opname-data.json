@@ -1,6 +1,6 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T00:48:22.445Z",
+  "exportedAt": "2026-12-24T00:51:43.835Z",
   "settings": {
     "appTitle": "Stock Opname",
     "theme": "light",
@@ -22,7 +22,7 @@
   "periods": {
     "Stock_opname_v14_2026_12": [
       {
-        "id": "p_1_0_1798073256482",
+        "id": "p_1_0_1798073467906",
         "no": 1,
         "name": "Mie Ramen Reguler ( 85gr )",
         "category": "Bahan Baku",
@@ -30,7 +30,7 @@
         "initialStock": 0,
         "physicalStock": 0,
         "inDays": [
-          100,
+          0,
           0,
           0,
           0,
@@ -97,7 +97,7 @@
         ]
       },
       {
-        "id": "p_2_1_1798073256482",
+        "id": "p_2_1_1798073467906",
         "no": 2,
         "name": "Mie Ramen Small ( 60gr )",
         "category": "Bahan Baku",
@@ -172,7 +172,7 @@
         ]
       },
       {
-        "id": "p_3_2_1798073256482",
+        "id": "p_3_2_1798073467906",
         "no": 3,
         "name": "Mie Nissin Carbonara ( 81gr )",
         "category": "Bahan Baku",
@@ -247,7 +247,7 @@
         ]
       },
       {
-        "id": "p_4_3_1798073256482",
+        "id": "p_4_3_1798073467907",
         "no": 4,
         "name": "Mie Nissin Torikara ( 76gr )",
         "category": "Bahan Baku",
@@ -322,7 +322,7 @@
         ]
       },
       {
-        "id": "p_5_4_1798073256482",
+        "id": "p_5_4_1798073467907",
         "no": 5,
         "name": "Bawang Bombay",
         "category": "Bahan Baku",
@@ -397,7 +397,7 @@
         ]
       },
       {
-        "id": "p_6_5_1798073256482",
+        "id": "p_6_5_1798073467907",
         "no": 6,
         "name": "Bawang Putih Chop",
         "category": "Bahan Baku",
@@ -472,7 +472,7 @@
         ]
       },
       {
-        "id": "p_7_6_1798073256482",
+        "id": "p_7_6_1798073467907",
         "no": 7,
         "name": "Negi/Daun Bawang",
         "category": "Bahan Baku",
@@ -547,7 +547,7 @@
         ]
       },
       {
-        "id": "p_8_7_1798073256482",
+        "id": "p_8_7_1798073467907",
         "no": 8,
         "name": "Jamur Kuping",
         "category": "Bahan Baku",
@@ -622,7 +622,7 @@
         ]
       },
       {
-        "id": "p_9_8_1798073256483",
+        "id": "p_9_8_1798073467907",
         "no": 9,
         "name": "Jamur Shitake",
         "category": "Bahan Baku",
@@ -697,7 +697,7 @@
         ]
       },
       {
-        "id": "p_10_9_1798073256483",
+        "id": "p_10_9_1798073467907",
         "no": 10,
         "name": "Jahe Gajah Chop",
         "category": "Bahan Baku",
@@ -772,7 +772,7 @@
         ]
       },
       {
-        "id": "p_11_10_1798073256483",
+        "id": "p_11_10_1798073467907",
         "no": 11,
         "name": "Wortel",
         "category": "Bahan Baku",
@@ -847,7 +847,7 @@
         ]
       },
       {
-        "id": "p_12_11_1798073256483",
+        "id": "p_12_11_1798073467907",
         "no": 12,
         "name": "Kentang",
         "category": "Bahan Baku",
@@ -922,7 +922,7 @@
         ]
       },
       {
-        "id": "p_13_12_1798073256483",
+        "id": "p_13_12_1798073467907",
         "no": 13,
         "name": "Sawi Putih",
         "category": "Bahan Baku",
@@ -997,7 +997,7 @@
         ]
       },
       {
-        "id": "p_14_13_1798073256483",
+        "id": "p_14_13_1798073467907",
         "no": 14,
         "name": "Tahu Putih",
         "category": "Bahan Baku",
@@ -1072,7 +1072,7 @@
         ]
       },
       {
-        "id": "p_15_14_1798073256483",
+        "id": "p_15_14_1798073467907",
         "no": 15,
         "name": "Cabai Rawit",
         "category": "Bahan Baku",
@@ -1147,7 +1147,7 @@
         ]
       },
       {
-        "id": "p_16_15_1798073256483",
+        "id": "p_16_15_1798073467907",
         "no": 16,
         "name": "Telur Omega 3",
         "category": "Bahan Baku",
@@ -1222,7 +1222,7 @@
         ]
       },
       {
-        "id": "p_17_16_1798073256483",
+        "id": "p_17_16_1798073467907",
         "no": 17,
         "name": "Jamur Champignon / Kancing",
         "category": "Bahan Baku",
@@ -1297,7 +1297,7 @@
         ]
       },
       {
-        "id": "p_18_17_1798073256483",
+        "id": "p_18_17_1798073467907",
         "no": 18,
         "name": "Bahan Gold Stock RAW",
         "category": "Bahan Baku",
@@ -1372,7 +1372,7 @@
         ]
       },
       {
-        "id": "p_19_18_1798073256483",
+        "id": "p_19_18_1798073467907",
         "no": 19,
         "name": "Bahan Kin Stock RAW",
         "category": "Bahan Baku",
@@ -1447,7 +1447,7 @@
         ]
       },
       {
-        "id": "p_20_19_1798073256483",
+        "id": "p_20_19_1798073467907",
         "no": 20,
         "name": "Ayam Fillet - Tori Chashu",
         "category": "Bahan Baku",
@@ -1522,7 +1522,7 @@
         ]
       },
       {
-        "id": "p_21_20_1798073256483",
+        "id": "p_21_20_1798073467907",
         "no": 21,
         "name": "Ayam Giling",
         "category": "Bahan Baku",
@@ -1597,7 +1597,7 @@
         ]
       },
       {
-        "id": "p_22_21_1798073256483",
+        "id": "p_22_21_1798073467907",
         "no": 22,
         "name": "Ayam Giling",
         "category": "Bahan Baku",
@@ -1672,7 +1672,7 @@
         ]
       },
       {
-        "id": "p_23_22_1798073256483",
+        "id": "p_23_22_1798073467907",
         "no": 23,
         "name": "Ayam Giling",
         "category": "Bahan Baku",
@@ -1747,7 +1747,7 @@
         ]
       },
       {
-        "id": "p_24_23_1798073256483",
+        "id": "p_24_23_1798073467907",
         "no": 24,
         "name": "Ayam Cincang Mix pack",
         "category": "Bahan Baku",
@@ -1822,7 +1822,7 @@
         ]
       },
       {
-        "id": "p_25_24_1798073256483",
+        "id": "p_25_24_1798073467907",
         "no": 25,
         "name": "Kulit Ayam ( Niniku )",
         "category": "Bahan Baku",
@@ -1897,7 +1897,7 @@
         ]
       },
       {
-        "id": "p_26_25_1798073256483",
+        "id": "p_26_25_1798073467907",
         "no": 26,
         "name": "Tetelan sapi",
         "category": "Bahan Baku",
@@ -1972,7 +1972,7 @@
         ]
       },
       {
-        "id": "p_28_26_1798073256483",
+        "id": "p_28_26_1798073467907",
         "no": 28,
         "name": "Shortplate Beef",
         "category": "Bahan Baku",
@@ -2047,7 +2047,7 @@
         ]
       },
       {
-        "id": "p_29_27_1798073256483",
+        "id": "p_29_27_1798073467907",
         "no": 29,
         "name": "Brisket Beef / Topside",
         "category": "Bahan Baku",
@@ -2122,7 +2122,7 @@
         ]
       },
       {
-        "id": "p_30_28_1798073256483",
+        "id": "p_30_28_1798073467907",
         "no": 30,
         "name": "Hambago Dumpling",
         "category": "Bahan Baku",
@@ -2197,7 +2197,7 @@
         ]
       },
       {
-        "id": "p_31_29_1798073256483",
+        "id": "p_31_29_1798073467907",
         "no": 31,
         "name": "Gyoza Skin / Kulit Gyoza (500gr)",
         "category": "Bahan Baku",
@@ -2272,7 +2272,7 @@
         ]
       },
       {
-        "id": "p_32_30_1798073256483",
+        "id": "p_32_30_1798073467907",
         "no": 32,
         "name": "Premium Dumpling Skin (500gr)",
         "category": "Bahan Baku",
@@ -2347,7 +2347,7 @@
         ]
       },
       {
-        "id": "p_33_31_1798073256483",
+        "id": "p_33_31_1798073467907",
         "no": 33,
         "name": "Amaizupai",
         "category": "Bahan Baku",
@@ -2422,7 +2422,7 @@
         ]
       },
       {
-        "id": "p_34_32_1798073256483",
+        "id": "p_34_32_1798073467907",
         "no": 34,
         "name": "Based Mentai",
         "category": "Bahan Baku",
@@ -2497,7 +2497,7 @@
         ]
       },
       {
-        "id": "p_35_33_1798073256483",
+        "id": "p_35_33_1798073467907",
         "no": 35,
         "name": "Based Tori Dampling (pack mini)",
         "category": "Bahan Baku",
@@ -2572,7 +2572,7 @@
         ]
       },
       {
-        "id": "p_36_34_1798073256483",
+        "id": "p_36_34_1798073467907",
         "no": 36,
         "name": "Based Wagyu Dampling",
         "category": "Bahan Baku",
@@ -2647,7 +2647,7 @@
         ]
       },
       {
-        "id": "p_37_35_1798073256483",
+        "id": "p_37_35_1798073467907",
         "no": 37,
         "name": "Mayonaise Mamasuka",
         "category": "Bahan Baku",
@@ -2722,7 +2722,7 @@
         ]
       },
       {
-        "id": "p_38_36_1798073256483",
+        "id": "p_38_36_1798073467907",
         "no": 38,
         "name": "Minyak Goreng",
         "category": "Bahan Baku",
@@ -2797,7 +2797,7 @@
         ]
       },
       {
-        "id": "p_43_37_1798073256483",
+        "id": "p_43_37_1798073467907",
         "no": 43,
         "name": "Premix Tori Baitan Soup",
         "category": "Premix Bumbu",
@@ -2872,7 +2872,7 @@
         ]
       },
       {
-        "id": "p_44_38_1798073256483",
+        "id": "p_44_38_1798073467907",
         "no": 44,
         "name": "Premix Tori Chashu",
         "category": "Premix Bumbu",
@@ -2947,7 +2947,7 @@
         ]
       },
       {
-        "id": "p_45_39_1798073256483",
+        "id": "p_45_39_1798073467907",
         "no": 45,
         "name": "Premix Tori Shumai",
         "category": "Premix Bumbu",
@@ -3022,7 +3022,7 @@
         ]
       },
       {
-        "id": "p_46_40_1798073256483",
+        "id": "p_46_40_1798073467907",
         "no": 46,
         "name": "Premix Tam-Tam",
         "category": "Premix Bumbu",
@@ -3097,7 +3097,7 @@
         ]
       },
       {
-        "id": "p_47_41_1798073256483",
+        "id": "p_47_41_1798073467907",
         "no": 47,
         "name": "Premix KCT",
         "category": "Premix Bumbu",
@@ -3172,7 +3172,7 @@
         ]
       },
       {
-        "id": "p_48_42_1798073256483",
+        "id": "p_48_42_1798073467907",
         "no": 48,
         "name": "Premix Aburakawa",
         "category": "Premix Bumbu",
@@ -3247,7 +3247,7 @@
         ]
       },
       {
-        "id": "p_49_43_1798073256483",
+        "id": "p_49_43_1798073467907",
         "no": 49,
         "name": "Premix Amai Shoyu",
         "category": "Premix Bumbu",
@@ -3322,7 +3322,7 @@
         ]
       },
       {
-        "id": "p_50_44_1798073256483",
+        "id": "p_50_44_1798073467907",
         "no": 50,
         "name": "Premix Ayam Cincang Sauce Jepang",
         "category": "Premix Bumbu",
@@ -3397,7 +3397,7 @@
         ]
       },
       {
-        "id": "p_51_45_1798073256483",
+        "id": "p_51_45_1798073467907",
         "no": 51,
         "name": "Premix BSK",
         "category": "Premix Bumbu",
@@ -3472,7 +3472,7 @@
         ]
       },
       {
-        "id": "p_52_46_1798073256483",
+        "id": "p_52_46_1798073467907",
         "no": 52,
         "name": "Premix BSP",
         "category": "Premix Bumbu",
@@ -3547,7 +3547,7 @@
         ]
       },
       {
-        "id": "p_53_47_1798073256483",
+        "id": "p_53_47_1798073467907",
         "no": 53,
         "name": "Premix BSS",
         "category": "Premix Bumbu",
@@ -3622,7 +3622,7 @@
         ]
       },
       {
-        "id": "p_54_48_1798073256483",
+        "id": "p_54_48_1798073467907",
         "no": 54,
         "name": "Premix Curry",
         "category": "Premix Bumbu",
@@ -3697,7 +3697,7 @@
         ]
       },
       {
-        "id": "p_55_49_1798073256483",
+        "id": "p_55_49_1798073467907",
         "no": 55,
         "name": "Premix Cream Ramen",
         "category": "Premix Bumbu",
@@ -3772,7 +3772,7 @@
         ]
       },
       {
-        "id": "p_56_50_1798073256483",
+        "id": "p_56_50_1798073467907",
         "no": 56,
         "name": "Premix Cream Kin Kakushi",
         "category": "Premix Bumbu",
@@ -3847,7 +3847,7 @@
         ]
       },
       {
-        "id": "p_57_51_1798073256483",
+        "id": "p_57_51_1798073467907",
         "no": 57,
         "name": "Premix Donburi Soup",
         "category": "Premix Bumbu",
@@ -3922,7 +3922,7 @@
         ]
       },
       {
-        "id": "p_58_52_1798073256483",
+        "id": "p_58_52_1798073467907",
         "no": 58,
         "name": "Premix Kin Gyoza",
         "category": "Premix Bumbu",
@@ -3997,7 +3997,7 @@
         ]
       },
       {
-        "id": "p_59_53_1798073256483",
+        "id": "p_59_53_1798073467908",
         "no": 59,
         "name": "Premix MTR",
         "category": "Premix Bumbu",
@@ -4072,7 +4072,7 @@
         ]
       },
       {
-        "id": "p_60_54_1798073256483",
+        "id": "p_60_54_1798073467908",
         "no": 60,
         "name": "Premix Niniku",
         "category": "Premix Bumbu",
@@ -4147,7 +4147,7 @@
         ]
       },
       {
-        "id": "p_61_55_1798073256483",
+        "id": "p_61_55_1798073467908",
         "no": 61,
         "name": "Premix Jouzu Sauce",
         "category": "Premix Bumbu",
@@ -4222,7 +4222,7 @@
         ]
       },
       {
-        "id": "p_62_56_1798073256483",
+        "id": "p_62_56_1798073467908",
         "no": 62,
         "name": "Premix Gyoza + Liquid",
         "category": "Premix Bumbu",
@@ -4297,7 +4297,7 @@
         ]
       },
       {
-        "id": "p_63_57_1798073256483",
+        "id": "p_63_57_1798073467908",
         "no": 63,
         "name": "Premix BSP Gyoza 2",
         "category": "Premix Bumbu",
@@ -4372,7 +4372,7 @@
         ]
       },
       {
-        "id": "p_64_58_1798073256483",
+        "id": "p_64_58_1798073467908",
         "no": 64,
         "name": "Premix Silk Pudding Milk",
         "category": "Premix Bumbu",
@@ -4447,7 +4447,7 @@
         ]
       },
       {
-        "id": "p_65_59_1798073256483",
+        "id": "p_65_59_1798073467908",
         "no": 65,
         "name": "Premix Shoyu Nitamago",
         "category": "Premix Bumbu",
@@ -4522,7 +4522,7 @@
         ]
       },
       {
-        "id": "p_66_60_1798073256483",
+        "id": "p_66_60_1798073467908",
         "no": 66,
         "name": "Premix Shoyu Soup",
         "category": "Premix Bumbu",
@@ -4597,7 +4597,7 @@
         ]
       },
       {
-        "id": "p_67_61_1798073256483",
+        "id": "p_67_61_1798073467908",
         "no": 67,
         "name": "Premix Soboro",
         "category": "Premix Bumbu",
@@ -4672,7 +4672,7 @@
         ]
       },
       {
-        "id": "p_68_62_1798073256483",
+        "id": "p_68_62_1798073467908",
         "no": 68,
         "name": "Premix Tar-Tar",
         "category": "Premix Bumbu",
@@ -4747,7 +4747,7 @@
         ]
       },
       {
-        "id": "p_69_63_1798073256483",
+        "id": "p_69_63_1798073467908",
         "no": 69,
         "name": "Premix Tare Sauce ( Omakase )",
         "category": "Premix Bumbu",
@@ -4822,7 +4822,7 @@
         ]
       },
       {
-        "id": "p_70_64_1798073256483",
+        "id": "p_70_64_1798073467908",
         "no": 70,
         "name": "Premix Truffle Sauce",
         "category": "Premix Bumbu",
@@ -4897,7 +4897,7 @@
         ]
       },
       {
-        "id": "p_71_65_1798073256483",
+        "id": "p_71_65_1798073467908",
         "no": 71,
         "name": "Premix Truffle Paste",
         "category": "Premix Bumbu",
@@ -4972,7 +4972,7 @@
         ]
       },
       {
-        "id": "p_72_66_1798073256483",
+        "id": "p_72_66_1798073467908",
         "no": 72,
         "name": "Premix Sauce Tako",
         "category": "Premix Bumbu",
@@ -5047,7 +5047,7 @@
         ]
       },
       {
-        "id": "p_73_67_1798073256483",
+        "id": "p_73_67_1798073467908",
         "no": 73,
         "name": "BB SD - Serbaguna",
         "category": "Premix Bumbu",
@@ -5122,7 +5122,7 @@
         ]
       },
       {
-        "id": "p_74_68_1798073256483",
+        "id": "p_74_68_1798073467908",
         "no": 74,
         "name": "BB PD - ( Double Rub : BB powder )",
         "category": "Premix Bumbu",
@@ -5197,7 +5197,7 @@
         ]
       },
       {
-        "id": "p_75_69_1798073256483",
+        "id": "p_75_69_1798073467908",
         "no": 75,
         "name": "BB Putih Rub Tori Chashu",
         "category": "Premix Bumbu",
@@ -5272,7 +5272,7 @@
         ]
       },
       {
-        "id": "p_76_70_1798073256483",
+        "id": "p_76_70_1798073467908",
         "no": 76,
         "name": "Bubuk Papain",
         "category": "Premix Bumbu",
@@ -5347,7 +5347,7 @@
         ]
       },
       {
-        "id": "p_77_71_1798073256483",
+        "id": "p_77_71_1798073467908",
         "no": 77,
         "name": "Brulee Powder",
         "category": "Premix Bumbu",
@@ -5422,7 +5422,7 @@
         ]
       },
       {
-        "id": "p_78_72_1798073256483",
+        "id": "p_78_72_1798073467908",
         "no": 78,
         "name": "Butter",
         "category": "Premix Bumbu",
@@ -5497,7 +5497,7 @@
         ]
       },
       {
-        "id": "p_79_73_1798073256484",
+        "id": "p_79_73_1798073467908",
         "no": 79,
         "name": "Butter Anchor ( 7gr )",
         "category": "Premix Bumbu",
@@ -5572,7 +5572,7 @@
         ]
       },
       {
-        "id": "p_80_74_1798073256484",
+        "id": "p_80_74_1798073467908",
         "no": 80,
         "name": "Bawang Putih Kupas",
         "category": "Premix Bumbu",
@@ -5647,7 +5647,7 @@
         ]
       },
       {
-        "id": "p_81_75_1798073256484",
+        "id": "p_81_75_1798073467908",
         "no": 81,
         "name": "Bawang Putih Chop ( Cup )",
         "category": "Premix Bumbu",
@@ -5722,7 +5722,7 @@
         ]
       },
       {
-        "id": "p_82_76_1798073256484",
+        "id": "p_82_76_1798073467908",
         "no": 82,
         "name": "Katsuobushi Premium",
         "category": "Premix Bumbu",
@@ -5797,7 +5797,7 @@
         ]
       },
       {
-        "id": "p_83_77_1798073256484",
+        "id": "p_83_77_1798073467908",
         "no": 83,
         "name": "Katsuobushi Daikichi",
         "category": "Premix Bumbu",
@@ -5872,7 +5872,7 @@
         ]
       },
       {
-        "id": "p_84_78_1798073256484",
+        "id": "p_84_78_1798073467908",
         "no": 84,
         "name": "Karubi Platter Powder",
         "category": "Premix Bumbu",
@@ -5947,7 +5947,7 @@
         ]
       },
       {
-        "id": "p_85_79_1798073256484",
+        "id": "p_85_79_1798073467908",
         "no": 85,
         "name": "Merica Ladaku",
         "category": "Premix Bumbu",
@@ -6022,7 +6022,7 @@
         ]
       },
       {
-        "id": "p_86_80_1798073256484",
+        "id": "p_86_80_1798073467908",
         "no": 86,
         "name": "Garlic Chili Oil",
         "category": "Premix Bumbu",
@@ -6097,7 +6097,7 @@
         ]
       },
       {
-        "id": "p_87_81_1798073256484",
+        "id": "p_87_81_1798073467908",
         "no": 87,
         "name": "Tam-Tam Oil",
         "category": "Premix Bumbu",
@@ -6172,7 +6172,7 @@
         ]
       },
       {
-        "id": "p_88_82_1798073256484",
+        "id": "p_88_82_1798073467908",
         "no": 88,
         "name": "Truffle Oil",
         "category": "Premix Bumbu",
@@ -6247,7 +6247,7 @@
         ]
       },
       {
-        "id": "p_89_83_1798073256484",
+        "id": "p_89_83_1798073467908",
         "no": 89,
         "name": "Truflle Spray",
         "category": "Premix Bumbu",
@@ -6322,7 +6322,7 @@
         ]
       },
       {
-        "id": "p_90_84_1798073256484",
+        "id": "p_90_84_1798073467908",
         "no": 90,
         "name": "Tuile Powder (isi 4)",
         "category": "Premix Bumbu",
@@ -6397,7 +6397,7 @@
         ]
       },
       {
-        "id": "p_91_85_1798073256484",
+        "id": "p_91_85_1798073467908",
         "no": 91,
         "name": "Togarashi",
         "category": "Premix Bumbu",
@@ -6472,7 +6472,7 @@
         ]
       },
       {
-        "id": "p_92_86_1798073256484",
+        "id": "p_92_86_1798073467908",
         "no": 92,
         "name": "TROB Powder",
         "category": "Premix Bumbu",
@@ -6547,7 +6547,7 @@
         ]
       },
       {
-        "id": "p_93_87_1798073256484",
+        "id": "p_93_87_1798073467908",
         "no": 93,
         "name": "Tepung Gyuniku",
         "category": "Premix Bumbu",
@@ -6622,7 +6622,7 @@
         ]
       },
       {
-        "id": "p_94_88_1798073256484",
+        "id": "p_94_88_1798073467908",
         "no": 94,
         "name": "Shirogane Sauce",
         "category": "Premix Bumbu",
@@ -6697,7 +6697,7 @@
         ]
       },
       {
-        "id": "p_96_89_1798073256484",
+        "id": "p_96_89_1798073467908",
         "no": 96,
         "name": "Gold Stock",
         "category": "Stock Outlet",
@@ -6772,7 +6772,7 @@
         ]
       },
       {
-        "id": "p_97_90_1798073256484",
+        "id": "p_97_90_1798073467908",
         "no": 97,
         "name": "Kin Stock",
         "category": "Stock Outlet",
@@ -6847,7 +6847,7 @@
         ]
       },
       {
-        "id": "p_98_91_1798073256484",
+        "id": "p_98_91_1798073467908",
         "no": 98,
         "name": "Kaldu Jamur",
         "category": "Stock Outlet",
@@ -6922,7 +6922,7 @@
         ]
       },
       {
-        "id": "p_99_92_1798073256484",
+        "id": "p_99_92_1798073467908",
         "no": 99,
         "name": "Jamur Shiitake Basah",
         "category": "Stock Outlet",
@@ -6997,7 +6997,7 @@
         ]
       },
       {
-        "id": "p_100_93_1798073256484",
+        "id": "p_100_93_1798073467908",
         "no": 100,
         "name": "Jamur Kuping Basah",
         "category": "Stock Outlet",
@@ -7072,7 +7072,7 @@
         ]
       },
       {
-        "id": "p_101_94_1798073256484",
+        "id": "p_101_94_1798073467908",
         "no": 101,
         "name": "Tori Chashu Marinade",
         "category": "Stock Outlet",
@@ -7147,7 +7147,7 @@
         ]
       },
       {
-        "id": "p_102_95_1798073256484",
+        "id": "p_102_95_1798073467908",
         "no": 102,
         "name": "Tori Gyoza",
         "category": "Stock Outlet",
@@ -7222,7 +7222,7 @@
         ]
       },
       {
-        "id": "p_103_96_1798073256484",
+        "id": "p_103_96_1798073467908",
         "no": 103,
         "name": "Tori Shumai",
         "category": "Stock Outlet",
@@ -7297,7 +7297,7 @@
         ]
       },
       {
-        "id": "p_104_97_1798073256484",
+        "id": "p_104_97_1798073467908",
         "no": 104,
         "name": "Tori Baitan Soup",
         "category": "Stock Outlet",
@@ -7372,7 +7372,7 @@
         ]
       },
       {
-        "id": "p_105_98_1798073256484",
+        "id": "p_105_98_1798073467908",
         "no": 105,
         "name": "Tori Baitan Soup ( Truffle )",
         "category": "Stock Outlet",
@@ -7447,7 +7447,7 @@
         ]
       },
       {
-        "id": "p_106_99_1798073256484",
+        "id": "p_106_99_1798073467908",
         "no": 106,
         "name": "Utsunomia - Kin Gyoza",
         "category": "Stock Outlet",
@@ -7522,7 +7522,7 @@
         ]
       },
       {
-        "id": "p_107_100_1798073256484",
+        "id": "p_107_100_1798073467908",
         "no": 107,
         "name": "Truffle Sauce",
         "category": "Stock Outlet",
@@ -7597,7 +7597,7 @@
         ]
       },
       {
-        "id": "p_108_101_1798073256484",
+        "id": "p_108_101_1798073467908",
         "no": 108,
         "name": "Prime Gold Stock",
         "category": "Stock Outlet",
@@ -7672,7 +7672,7 @@
         ]
       },
       {
-        "id": "p_109_102_1798073256484",
+        "id": "p_109_102_1798073467908",
         "no": 109,
         "name": "Prime Gold Stock Mini",
         "category": "Stock Outlet",
@@ -7747,7 +7747,7 @@
         ]
       },
       {
-        "id": "p_110_103_1798073256484",
+        "id": "p_110_103_1798073467908",
         "no": 110,
         "name": "Kin Kakushi Bites",
         "category": "Stock Outlet",
@@ -7822,7 +7822,7 @@
         ]
       },
       {
-        "id": "p_111_104_1798073256484",
+        "id": "p_111_104_1798073467908",
         "no": 111,
         "name": "Kin Aburakawa Pack",
         "category": "Stock Outlet",
@@ -7897,7 +7897,7 @@
         ]
       },
       {
-        "id": "p_112_105_1798073256484",
+        "id": "p_112_105_1798073467908",
         "no": 112,
         "name": "Kin Gyoza Mini",
         "category": "Stock Outlet",
@@ -7972,7 +7972,7 @@
         ]
       },
       {
-        "id": "p_113_106_1798073256484",
+        "id": "p_113_106_1798073467908",
         "no": 113,
         "name": "Kuro Moyasu Stock ( 1500ml )",
         "category": "Stock Outlet",
@@ -8047,7 +8047,7 @@
         ]
       },
       {
-        "id": "p_114_107_1798073256484",
+        "id": "p_114_107_1798073467908",
         "no": 114,
         "name": "Kuro Moyasu Stock ( 150ml )",
         "category": "Stock Outlet",
@@ -8122,7 +8122,7 @@
         ]
       },
       {
-        "id": "p_115_108_1798073256484",
+        "id": "p_115_108_1798073467908",
         "no": 115,
         "name": "Based Stock Curry",
         "category": "Stock Outlet",
@@ -8197,7 +8197,7 @@
         ]
       },
       {
-        "id": "p_116_109_1798073256484",
+        "id": "p_116_109_1798073467908",
         "no": 116,
         "name": "Based Stock Ramen",
         "category": "Stock Outlet",
@@ -8272,7 +8272,7 @@
         ]
       },
       {
-        "id": "p_117_110_1798073256484",
+        "id": "p_117_110_1798073467908",
         "no": 117,
         "name": "Based Stock Shoyu",
         "category": "Stock Outlet",
@@ -8347,7 +8347,7 @@
         ]
       },
       {
-        "id": "p_118_111_1798073256484",
+        "id": "p_118_111_1798073467908",
         "no": 118,
         "name": "Potato Stick",
         "category": "Stock Outlet",
@@ -8422,7 +8422,7 @@
         ]
       },
       {
-        "id": "p_119_112_1798073256484",
+        "id": "p_119_112_1798073467908",
         "no": 119,
         "name": "Potato Shoestring",
         "category": "Stock Outlet",
@@ -8497,7 +8497,7 @@
         ]
       },
       {
-        "id": "p_120_113_1798073256484",
+        "id": "p_120_113_1798073467908",
         "no": 120,
         "name": "Sweet Corn Frozen",
         "category": "Stock Outlet",
@@ -8572,7 +8572,7 @@
         ]
       },
       {
-        "id": "p_121_114_1798073256484",
+        "id": "p_121_114_1798073467908",
         "no": 121,
         "name": "Gyubaraniku",
         "category": "Stock Outlet",
@@ -8647,7 +8647,7 @@
         ]
       },
       {
-        "id": "p_122_115_1798073256484",
+        "id": "p_122_115_1798073467908",
         "no": 122,
         "name": "Gyuniku",
         "category": "Stock Outlet",
@@ -8722,7 +8722,7 @@
         ]
       },
       {
-        "id": "p_123_116_1798073256484",
+        "id": "p_123_116_1798073467908",
         "no": 123,
         "name": "Karubi Beef",
         "category": "Stock Outlet",
@@ -8797,7 +8797,7 @@
         ]
       },
       {
-        "id": "p_124_117_1798073256484",
+        "id": "p_124_117_1798073467908",
         "no": 124,
         "name": "Tam-Tam",
         "category": "Stock Outlet",
@@ -8872,7 +8872,7 @@
         ]
       },
       {
-        "id": "p_125_118_1798073256484",
+        "id": "p_125_118_1798073467908",
         "no": 125,
         "name": "Karai Chili Tam-Tam",
         "category": "Stock Outlet",
@@ -8947,7 +8947,7 @@
         ]
       },
       {
-        "id": "p_126_119_1798073256484",
+        "id": "p_126_119_1798073467908",
         "no": 126,
         "name": "Nitamago",
         "category": "Stock Outlet",
@@ -9022,7 +9022,7 @@
         ]
       },
       {
-        "id": "p_127_120_1798073256484",
+        "id": "p_127_120_1798073467908",
         "no": 127,
         "name": "Tokyo Tori",
         "category": "Stock Outlet",
@@ -9097,7 +9097,7 @@
         ]
       },
       {
-        "id": "p_128_121_1798073256484",
+        "id": "p_128_121_1798073467908",
         "no": 128,
         "name": "Soboro Tori",
         "category": "Stock Outlet",
@@ -9172,7 +9172,7 @@
         ]
       },
       {
-        "id": "p_129_122_1798073256484",
+        "id": "p_129_122_1798073467908",
         "no": 129,
         "name": "Niniku Paste ( Secret Oil )",
         "category": "Stock Outlet",
@@ -9247,7 +9247,7 @@
         ]
       },
       {
-        "id": "p_130_123_1798073256484",
+        "id": "p_130_123_1798073467908",
         "no": 130,
         "name": "Miso Tare Glaze",
         "category": "Stock Outlet",
@@ -9322,7 +9322,7 @@
         ]
       },
       {
-        "id": "p_131_124_1798073256484",
+        "id": "p_131_124_1798073467908",
         "no": 131,
         "name": "Tar-Tar Sauce",
         "category": "Stock Outlet",
@@ -9397,7 +9397,7 @@
         ]
       },
       {
-        "id": "p_132_125_1798073256484",
+        "id": "p_132_125_1798073467908",
         "no": 132,
         "name": "Nori Cacah",
         "category": "Stock Outlet",
@@ -9472,7 +9472,7 @@
         ]
       },
       {
-        "id": "p_133_126_1798073256484",
+        "id": "p_133_126_1798073467908",
         "no": 133,
         "name": "Nori Tabur",
         "category": "Stock Outlet",
@@ -9547,7 +9547,7 @@
         ]
       },
       {
-        "id": "p_134_127_1798073256484",
+        "id": "p_134_127_1798073467908",
         "no": 134,
         "name": "Sauce Tako",
         "category": "Stock Outlet",
@@ -9622,7 +9622,7 @@
         ]
       },
       {
-        "id": "p_135_128_1798073256484",
+        "id": "p_135_128_1798073467908",
         "no": 135,
         "name": "Secret Cream - 500ml",
         "category": "Stock Outlet",
@@ -9697,7 +9697,7 @@
         ]
       },
       {
-        "id": "p_136_129_1798073256484",
+        "id": "p_136_129_1798073467908",
         "no": 136,
         "name": "Shoyu Kiwami Soup",
         "category": "Stock Outlet",
@@ -9772,7 +9772,7 @@
         ]
       },
       {
-        "id": "p_137_130_1798073256484",
+        "id": "p_137_130_1798073467908",
         "no": 137,
         "name": "Kogane No Itadaki Soup",
         "category": "Stock Outlet",
@@ -9847,7 +9847,7 @@
         ]
       },
       {
-        "id": "p_138_131_1798073256484",
+        "id": "p_138_131_1798073467908",
         "no": 138,
         "name": "Wagyu Tofu (isi 10)",
         "category": "Stock Outlet",
@@ -9922,7 +9922,7 @@
         ]
       },
       {
-        "id": "p_139_132_1798073256484",
+        "id": "p_139_132_1798073467908",
         "no": 139,
         "name": "White Sesame",
         "category": "Stock Outlet",
@@ -9997,7 +9997,7 @@
         ]
       },
       {
-        "id": "p_140_133_1798073256484",
+        "id": "p_140_133_1798073467909",
         "no": 140,
         "name": "Mushroom Stock",
         "category": "Stock Outlet",
@@ -10072,7 +10072,7 @@
         ]
       },
       {
-        "id": "p_141_134_1798073256484",
+        "id": "p_141_134_1798073467909",
         "no": 141,
         "name": "Mayonaise - 500ml",
         "category": "Stock Outlet",
@@ -10147,7 +10147,7 @@
         ]
       },
       {
-        "id": "p_142_135_1798073256484",
+        "id": "p_142_135_1798073467909",
         "no": 142,
         "name": "Silk Pudding Milk",
         "category": "Stock Outlet",
@@ -10222,7 +10222,7 @@
         ]
       },
       {
-        "id": "p_143_136_1798073256484",
+        "id": "p_143_136_1798073467909",
         "no": 143,
         "name": "Kimochi Pudding Milk",
         "category": "Stock Outlet",
@@ -10297,7 +10297,7 @@
         ]
       },
       {
-        "id": "p_144_137_1798073256484",
+        "id": "p_144_137_1798073467909",
         "no": 144,
         "name": "Amai Shoyu",
         "category": "Stock Outlet",
@@ -10372,7 +10372,7 @@
         ]
       },
       {
-        "id": "p_145_138_1798073256484",
+        "id": "p_145_138_1798073467909",
         "no": 145,
         "name": "Gyoza Oil",
         "category": "Stock Outlet",
@@ -10447,7 +10447,7 @@
         ]
       },
       {
-        "id": "p_146_139_1798073256484",
+        "id": "p_146_139_1798073467909",
         "no": 146,
         "name": "Golden Shoyu (pack mini)",
         "category": "Stock Outlet",
@@ -10522,7 +10522,7 @@
         ]
       },
       {
-        "id": "p_147_140_1798073256484",
+        "id": "p_147_140_1798073467909",
         "no": 147,
         "name": "Honey Vinegar (pack mini)",
         "category": "Stock Outlet",
@@ -10597,7 +10597,7 @@
         ]
       },
       {
-        "id": "p_148_141_1798073256484",
+        "id": "p_148_141_1798073467909",
         "no": 148,
         "name": "Karami Sauce",
         "category": "Stock Outlet",
@@ -10672,7 +10672,7 @@
         ]
       },
       {
-        "id": "p_149_142_1798073256484",
+        "id": "p_149_142_1798073467909",
         "no": 149,
         "name": "Keju Melted",
         "category": "Stock Outlet",
@@ -10747,7 +10747,7 @@
         ]
       },
       {
-        "id": "p_150_143_1798073256484",
+        "id": "p_150_143_1798073467909",
         "no": 150,
         "name": "Kinako Powder",
         "category": "Stock Outlet",
@@ -10822,7 +10822,7 @@
         ]
       },
       {
-        "id": "p_151_144_1798073256484",
+        "id": "p_151_144_1798073467909",
         "no": 151,
         "name": "Mentai Sauce",
         "category": "Stock Outlet",
@@ -10897,7 +10897,7 @@
         ]
       },
       {
-        "id": "p_152_145_1798073256484",
+        "id": "p_152_145_1798073467909",
         "no": 152,
         "name": "Niniku Sosu",
         "category": "Stock Outlet",
@@ -10972,7 +10972,7 @@
         ]
       },
       {
-        "id": "p_153_146_1798073256484",
+        "id": "p_153_146_1798073467909",
         "no": 153,
         "name": "Tepung Kremes",
         "category": "Stock Outlet",
@@ -11047,7 +11047,7 @@
         ]
       },
       {
-        "id": "p_154_147_1798073256484",
+        "id": "p_154_147_1798073467909",
         "no": 154,
         "name": "Tepung Omelet",
         "category": "Stock Outlet",
@@ -11122,7 +11122,7 @@
         ]
       },
       {
-        "id": "p_155_148_1798073256484",
+        "id": "p_155_148_1798073467909",
         "no": 155,
         "name": "Gold Flakes",
         "category": "Stock Outlet",
@@ -11197,7 +11197,7 @@
         ]
       },
       {
-        "id": "p_154_149_1798073256484",
+        "id": "p_154_149_1798073467909",
         "no": 154,
         "name": "Soda Mizu",
         "category": "Stock Pendukung",
@@ -11272,7 +11272,7 @@
         ]
       },
       {
-        "id": "p_155_150_1798073256484",
+        "id": "p_155_150_1798073467909",
         "no": 155,
         "name": "Orenji Syrup",
         "category": "Stock Pendukung",
@@ -11347,7 +11347,7 @@
         ]
       },
       {
-        "id": "p_156_151_1798073256484",
+        "id": "p_156_151_1798073467909",
         "no": 156,
         "name": "Ichigo Syrup",
         "category": "Stock Pendukung",
@@ -11422,7 +11422,7 @@
         ]
       },
       {
-        "id": "p_157_152_1798073256484",
+        "id": "p_157_152_1798073467909",
         "no": 157,
         "name": "Raichi Syrup",
         "category": "Stock Pendukung",
@@ -11497,7 +11497,7 @@
         ]
       },
       {
-        "id": "p_158_153_1798073256484",
+        "id": "p_158_153_1798073467909",
         "no": 158,
         "name": "Gum Syrup",
         "category": "Stock Pendukung",
@@ -11572,7 +11572,7 @@
         ]
       },
       {
-        "id": "p_159_154_1798073256485",
+        "id": "p_159_154_1798073467909",
         "no": 159,
         "name": "Ocha Tea",
         "category": "Stock Pendukung",
@@ -11647,7 +11647,7 @@
         ]
       },
       {
-        "id": "p_161_155_1798073256485",
+        "id": "p_161_155_1798073467909",
         "no": 161,
         "name": "Alumunium Foil",
         "category": "Packaging",
@@ -11722,7 +11722,7 @@
         ]
       },
       {
-        "id": "p_162_156_1798073256485",
+        "id": "p_162_156_1798073467909",
         "no": 162,
         "name": "Alumunium Pack ( XL ) AL BX 5600",
         "category": "Packaging",
@@ -11797,7 +11797,7 @@
         ]
       },
       {
-        "id": "p_163_157_1798073256485",
+        "id": "p_163_157_1798073467909",
         "no": 163,
         "name": "Alumunium Pack AL BX 4381",
         "category": "Packaging",
@@ -11872,7 +11872,7 @@
         ]
       },
       {
-        "id": "p_164_158_1798073256485",
+        "id": "p_164_158_1798073467909",
         "no": 164,
         "name": "Tutup Alumunium Pack AL AX 350",
         "category": "Packaging",
@@ -11947,7 +11947,7 @@
         ]
       },
       {
-        "id": "p_165_159_1798073256485",
+        "id": "p_165_159_1798073467909",
         "no": 165,
         "name": "Botol Tori Baitan  Soup",
         "category": "Packaging",
@@ -12022,7 +12022,7 @@
         ]
       },
       {
-        "id": "p_166_160_1798073256485",
+        "id": "p_166_160_1798073467909",
         "no": 166,
         "name": "Box Eco 20*20 ( Paxel )",
         "category": "Packaging",
@@ -12097,7 +12097,7 @@
         ]
       },
       {
-        "id": "p_167_161_1798073256485",
+        "id": "p_167_161_1798073467909",
         "no": 167,
         "name": "Box Gold 10*20 Originaru",
         "category": "Packaging",
@@ -12172,7 +12172,7 @@
         ]
       },
       {
-        "id": "p_168_162_1798073256485",
+        "id": "p_168_162_1798073467909",
         "no": 168,
         "name": "Bubble Wrap",
         "category": "Packaging",
@@ -12247,7 +12247,7 @@
         ]
       },
       {
-        "id": "p_169_163_1798073256485",
+        "id": "p_169_163_1798073467909",
         "no": 169,
         "name": "Cover Sumpit & sendok",
         "category": "Packaging",
@@ -12322,7 +12322,7 @@
         ]
       },
       {
-        "id": "p_170_164_1798073256485",
+        "id": "p_170_164_1798073467909",
         "no": 170,
         "name": "Cup Pudding 200ml",
         "category": "Packaging",
@@ -12397,7 +12397,7 @@
         ]
       },
       {
-        "id": "p_171_165_1798073256485",
+        "id": "p_171_165_1798073467909",
         "no": 171,
         "name": "Cup Sauce Klir 35ml",
         "category": "Packaging",
@@ -12472,7 +12472,7 @@
         ]
       },
       {
-        "id": "p_172_166_1798073256485",
+        "id": "p_172_166_1798073467909",
         "no": 172,
         "name": "Cup Sauce Mika - Kecil",
         "category": "Packaging",
@@ -12547,7 +12547,7 @@
         ]
       },
       {
-        "id": "p_173_167_1798073256485",
+        "id": "p_173_167_1798073467909",
         "no": 173,
         "name": "Cup Sauce Mika - Sedang",
         "category": "Packaging",
@@ -12622,7 +12622,7 @@
         ]
       },
       {
-        "id": "p_174_168_1798073256485",
+        "id": "p_174_168_1798073467909",
         "no": 174,
         "name": "Garpu Plastik Hitam",
         "category": "Packaging",
@@ -12697,7 +12697,7 @@
         ]
       },
       {
-        "id": "p_175_169_1798073256485",
+        "id": "p_175_169_1798073467909",
         "no": 175,
         "name": "Gelas Cup 10 Oz",
         "category": "Packaging",
@@ -12772,7 +12772,7 @@
         ]
       },
       {
-        "id": "p_176_170_1798073256485",
+        "id": "p_176_170_1798073467909",
         "no": 176,
         "name": "Greeting Card - Cetak",
         "category": "Packaging",
@@ -12847,7 +12847,7 @@
         ]
       },
       {
-        "id": "p_177_171_1798073256485",
+        "id": "p_177_171_1798073467909",
         "no": 177,
         "name": "Isi Strapless",
         "category": "Packaging",
@@ -12922,7 +12922,7 @@
         ]
       },
       {
-        "id": "p_178_172_1798073256485",
+        "id": "p_178_172_1798073467909",
         "no": 178,
         "name": "Kartu \"How To Eat\"/\"Post Ramen Series\"",
         "category": "Packaging",
@@ -12997,7 +12997,7 @@
         ]
       },
       {
-        "id": "p_179_173_1798073256485",
+        "id": "p_179_173_1798073467909",
         "no": 179,
         "name": "Kresek Putih Besar",
         "category": "Packaging",
@@ -13072,7 +13072,7 @@
         ]
       },
       {
-        "id": "p_180_174_1798073256485",
+        "id": "p_180_174_1798073467909",
         "no": 180,
         "name": "Kresek Putih Kecil",
         "category": "Packaging",
@@ -13147,7 +13147,7 @@
         ]
       },
       {
-        "id": "p_181_175_1798073256485",
+        "id": "p_181_175_1798073467909",
         "no": 181,
         "name": "Kresek Putih Sedang",
         "category": "Packaging",
@@ -13222,7 +13222,7 @@
         ]
       },
       {
-        "id": "p_182_176_1798073256485",
+        "id": "p_182_176_1798073467909",
         "no": 182,
         "name": "Lakban Besar",
         "category": "Packaging",
@@ -13297,7 +13297,7 @@
         ]
       },
       {
-        "id": "p_183_177_1798073256485",
+        "id": "p_183_177_1798073467909",
         "no": 183,
         "name": "Lakban Kecil",
         "category": "Packaging",
@@ -13372,7 +13372,7 @@
         ]
       },
       {
-        "id": "p_184_178_1798073256485",
+        "id": "p_184_178_1798073467909",
         "no": 184,
         "name": "Lunch Box L Brown Aldo 290",
         "category": "Packaging",
@@ -13447,7 +13447,7 @@
         ]
       },
       {
-        "id": "p_185_179_1798073256485",
+        "id": "p_185_179_1798073467909",
         "no": 185,
         "name": "Lunch Box S Brown Aldo 290",
         "category": "Packaging",
@@ -13522,7 +13522,7 @@
         ]
       },
       {
-        "id": "p_186_180_1798073256485",
+        "id": "p_186_180_1798073467909",
         "no": 186,
         "name": "Mangkok Plastik + Ttup ( Dlm kota )",
         "category": "Packaging",
@@ -13597,7 +13597,7 @@
         ]
       },
       {
-        "id": "p_187_181_1798073256485",
+        "id": "p_187_181_1798073467909",
         "no": 187,
         "name": "Mangkok Plastik + Ttup ( Luar kota )",
         "category": "Packaging",
@@ -13672,7 +13672,7 @@
         ]
       },
       {
-        "id": "p_188_182_1798073256485",
+        "id": "p_188_182_1798073467909",
         "no": 188,
         "name": "Mika LUX 7C Kecil Pack Nitamago",
         "category": "Packaging",
@@ -13747,7 +13747,7 @@
         ]
       },
       {
-        "id": "p_189_183_1798073256485",
+        "id": "p_189_183_1798073467909",
         "no": 189,
         "name": "Mika MKP 7L Sedang ( Pack Gyoza )",
         "category": "Packaging",
@@ -13822,7 +13822,7 @@
         ]
       },
       {
-        "id": "p_190_184_1798073256485",
+        "id": "p_190_184_1798073467909",
         "no": 190,
         "name": "Mika Sedang - Takeaway",
         "category": "Packaging",
@@ -13897,7 +13897,7 @@
         ]
       },
       {
-        "id": "p_191_185_1798073256485",
+        "id": "p_191_185_1798073467909",
         "no": 191,
         "name": "Nametag Gyozamen Takeaway",
         "category": "Packaging",
@@ -13972,7 +13972,7 @@
         ]
       },
       {
-        "id": "p_192_186_1798073256485",
+        "id": "p_192_186_1798073467909",
         "no": 192,
         "name": "Paper Box 18*18",
         "category": "Packaging",
@@ -14047,7 +14047,7 @@
         ]
       },
       {
-        "id": "p_193_187_1798073256485",
+        "id": "p_193_187_1798073467909",
         "no": 193,
         "name": "Paper Tray Eco",
         "category": "Packaging",
@@ -14122,7 +14122,7 @@
         ]
       },
       {
-        "id": "p_194_188_1798073256485",
+        "id": "p_194_188_1798073467909",
         "no": 194,
         "name": "Paper Tray Eco Mini",
         "category": "Packaging",
@@ -14197,7 +14197,7 @@
         ]
       },
       {
-        "id": "p_195_189_1798073256485",
+        "id": "p_195_189_1798073467909",
         "no": 195,
         "name": "Piping Bag Besar",
         "category": "Packaging",
@@ -14272,7 +14272,7 @@
         ]
       },
       {
-        "id": "p_196_190_1798073256485",
+        "id": "p_196_190_1798073467909",
         "no": 196,
         "name": "Plastik BIMA 2kg",
         "category": "Packaging",
@@ -14347,7 +14347,7 @@
         ]
       },
       {
-        "id": "p_197_191_1798073256485",
+        "id": "p_197_191_1798073467909",
         "no": 197,
         "name": "Plastik BIMA 3kg",
         "category": "Packaging",
@@ -14422,7 +14422,7 @@
         ]
       },
       {
-        "id": "p_198_192_1798073256485",
+        "id": "p_198_192_1798073467909",
         "no": 198,
         "name": "Plastik Ctik 3*4 - Golden Shoyu",
         "category": "Packaging",
@@ -14497,7 +14497,7 @@
         ]
       },
       {
-        "id": "p_199_193_1798073256485",
+        "id": "p_199_193_1798073467909",
         "no": 199,
         "name": "Plastik Ctik 5*8 - Pack Chives",
         "category": "Packaging",
@@ -14572,7 +14572,7 @@
         ]
       },
       {
-        "id": "p_200_194_1798073256485",
+        "id": "p_200_194_1798073467909",
         "no": 200,
         "name": "Plastik Ctik 6*10 - Pack Mushroom",
         "category": "Packaging",
@@ -14647,7 +14647,7 @@
         ]
       },
       {
-        "id": "p_201_195_1798073256485",
+        "id": "p_201_195_1798073467909",
         "no": 201,
         "name": "Plastik HD Boyo 1kg",
         "category": "Packaging",
@@ -14722,7 +14722,7 @@
         ]
       },
       {
-        "id": "p_202_196_1798073256485",
+        "id": "p_202_196_1798073467909",
         "no": 202,
         "name": "Plastik HD Boyo 3kg",
         "category": "Packaging",
@@ -14797,7 +14797,7 @@
         ]
       },
       {
-        "id": "p_203_197_1798073256485",
+        "id": "p_203_197_1798073467909",
         "no": 203,
         "name": "Plastik OPP Lem 6*20cm",
         "category": "Packaging",
@@ -14872,7 +14872,7 @@
         ]
       },
       {
-        "id": "p_204_198_1798073256485",
+        "id": "p_204_198_1798073467909",
         "no": 204,
         "name": "Plastik OPP Lem 7*22cm",
         "category": "Packaging",
@@ -14947,7 +14947,7 @@
         ]
       },
       {
-        "id": "p_205_199_1798073256485",
+        "id": "p_205_199_1798073467909",
         "no": 205,
         "name": "Plastik PE Jerapah 1kg",
         "category": "Packaging",
@@ -15022,7 +15022,7 @@
         ]
       },
       {
-        "id": "p_206_200_1798073256485",
+        "id": "p_206_200_1798073467909",
         "no": 206,
         "name": "Plastik PE Jerapah 2kg",
         "category": "Packaging",
@@ -15097,7 +15097,7 @@
         ]
       },
       {
-        "id": "p_207_201_1798073256485",
+        "id": "p_207_201_1798073467909",
         "no": 207,
         "name": "Plastik PE Jerapah 3kg",
         "category": "Packaging",
@@ -15172,7 +15172,7 @@
         ]
       },
       {
-        "id": "p_208_202_1798073256485",
+        "id": "p_208_202_1798073467909",
         "no": 208,
         "name": "Plastik Wrap",
         "category": "Packaging",
@@ -15247,7 +15247,7 @@
         ]
       },
       {
-        "id": "p_209_203_1798073256485",
+        "id": "p_209_203_1798073467909",
         "no": 209,
         "name": "Rice Wrap",
         "category": "Packaging",
@@ -15322,7 +15322,7 @@
         ]
       },
       {
-        "id": "p_210_204_1798073256485",
+        "id": "p_210_204_1798073467909",
         "no": 210,
         "name": "Rice Wrap Gyozamen",
         "category": "Packaging",
@@ -15397,7 +15397,7 @@
         ]
       },
       {
-        "id": "p_211_205_1798073256485",
+        "id": "p_211_205_1798073467909",
         "no": 211,
         "name": "Sabuk Bowl Gyozamen",
         "category": "Packaging",
@@ -15472,7 +15472,7 @@
         ]
       },
       {
-        "id": "p_212_206_1798073256485",
+        "id": "p_212_206_1798073467909",
         "no": 212,
         "name": "Sarung Tangan Karet",
         "category": "Packaging",
@@ -15547,7 +15547,7 @@
         ]
       },
       {
-        "id": "p_213_207_1798073256485",
+        "id": "p_213_207_1798073467909",
         "no": 213,
         "name": "Sarung Tangan Plastik",
         "category": "Packaging",
@@ -15622,7 +15622,7 @@
         ]
       },
       {
-        "id": "p_214_208_1798073256485",
+        "id": "p_214_208_1798073467909",
         "no": 214,
         "name": "Sedotan",
         "category": "Packaging",
@@ -15697,7 +15697,7 @@
         ]
       },
       {
-        "id": "p_215_209_1798073256485",
+        "id": "p_215_209_1798073467909",
         "no": 215,
         "name": "Sendok Bebek Putih",
         "category": "Packaging",
@@ -15772,7 +15772,7 @@
         ]
       },
       {
-        "id": "p_216_210_1798073256485",
+        "id": "p_216_210_1798073467909",
         "no": 216,
         "name": "Sendok Plastik Hitam",
         "category": "Packaging",
@@ -15847,7 +15847,7 @@
         ]
       },
       {
-        "id": "p_217_211_1798073256485",
+        "id": "p_217_211_1798073467909",
         "no": 217,
         "name": "Sendok Plastik Putih",
         "category": "Packaging",
@@ -15922,7 +15922,7 @@
         ]
       },
       {
-        "id": "p_218_212_1798073256485",
+        "id": "p_218_212_1798073467909",
         "no": 218,
         "name": "Sterofoam Tray KC-5",
         "category": "Packaging",
@@ -15997,7 +15997,7 @@
         ]
       },
       {
-        "id": "p_219_213_1798073256485",
+        "id": "p_219_213_1798073467909",
         "no": 219,
         "name": "Sumpit Sukawa isi 50pcs",
         "category": "Packaging",
@@ -16072,7 +16072,7 @@
         ]
       },
       {
-        "id": "p_220_214_1798073256485",
+        "id": "p_220_214_1798073467909",
         "no": 220,
         "name": "Tali Ties",
         "category": "Packaging",
@@ -16147,7 +16147,7 @@
         ]
       },
       {
-        "id": "p_221_215_1798073256485",
+        "id": "p_221_215_1798073467909",
         "no": 221,
         "name": "Thinwall 500ml",
         "category": "Packaging",
@@ -16222,7 +16222,7 @@
         ]
       },
       {
-        "id": "p_222_216_1798073256485",
+        "id": "p_222_216_1798073467909",
         "no": 222,
         "name": "Thinwall 650ml",
         "category": "Packaging",
@@ -16297,7 +16297,7 @@
         ]
       },
       {
-        "id": "p_223_217_1798073256485",
+        "id": "p_223_217_1798073467909",
         "no": 223,
         "name": "Thinwall 750ml",
         "category": "Packaging",
@@ -16372,7 +16372,7 @@
         ]
       },
       {
-        "id": "p_224_218_1798073256485",
+        "id": "p_224_218_1798073467909",
         "no": 224,
         "name": "Trasbag Besar (50×60)",
         "category": "Packaging",
@@ -16447,7 +16447,7 @@
         ]
       },
       {
-        "id": "p_225_219_1798073256485",
+        "id": "p_225_219_1798073467909",
         "no": 225,
         "name": "Trasbag Besar (75×100)",
         "category": "Packaging",
@@ -16522,7 +16522,7 @@
         ]
       },
       {
-        "id": "p_226_220_1798073256485",
+        "id": "p_226_220_1798073467909",
         "no": 226,
         "name": "Trasbag Kecil",
         "category": "Packaging",
@@ -16597,7 +16597,7 @@
         ]
       },
       {
-        "id": "p_227_221_1798073256485",
+        "id": "p_227_221_1798073467909",
         "no": 227,
         "name": "Trasbag Sedang",
         "category": "Packaging",
@@ -16672,7 +16672,7 @@
         ]
       },
       {
-        "id": "p_228_222_1798073256485",
+        "id": "p_228_222_1798073467909",
         "no": 228,
         "name": "Tusuk Gigi",
         "category": "Packaging",
@@ -16747,7 +16747,7 @@
         ]
       },
       {
-        "id": "p_229_223_1798073256485",
+        "id": "p_229_223_1798073467909",
         "no": 229,
         "name": "Thermal EPOS 58mm*30mm ( isi 10pcs )",
         "category": "Packaging",
@@ -16822,7 +16822,7 @@
         ]
       },
       {
-        "id": "p_230_224_1798073256485",
+        "id": "p_230_224_1798073467909",
         "no": 230,
         "name": "Tissue Napkin Livi",
         "category": "Packaging",
@@ -16897,7 +16897,7 @@
         ]
       },
       {
-        "id": "p_231_225_1798073256485",
+        "id": "p_231_225_1798073467909",
         "no": 231,
         "name": "Tissue Towel Livi",
         "category": "Packaging",
@@ -16972,7 +16972,7 @@
         ]
       },
       {
-        "id": "p_232_226_1798073256485",
+        "id": "p_232_226_1798073467909",
         "no": 232,
         "name": "Masker Kitchen",
         "category": "Packaging",
@@ -17047,7 +17047,7 @@
         ]
       },
       {
-        "id": "p_232_227_1798073256485",
+        "id": "p_232_227_1798073467909",
         "no": 232,
         "name": "Stiker Cup Transparan Kiyoji",
         "category": "sticker",
@@ -17122,7 +17122,7 @@
         ]
       },
       {
-        "id": "p_233_228_1798073256485",
+        "id": "p_233_228_1798073467909",
         "no": 233,
         "name": "Stiker Botol Tori Baitan Soup ( Luar Kota )",
         "category": "sticker",
@@ -17197,7 +17197,7 @@
         ]
       },
       {
-        "id": "p_234_229_1798073256485",
+        "id": "p_234_229_1798073467909",
         "no": 234,
         "name": "Stiker Sauce Honey Vinegar Chili  ( btl )",
         "category": "sticker",
@@ -17272,7 +17272,7 @@
         ]
       },
       {
-        "id": "p_235_230_1798073256485",
+        "id": "p_235_230_1798073467909",
         "no": 235,
         "name": "Stiker Sauce Golen Shoyu ( btl )",
         "category": "sticker",
@@ -17347,7 +17347,7 @@
         ]
       },
       {
-        "id": "p_236_231_1798073256485",
+        "id": "p_236_231_1798073467909",
         "no": 236,
         "name": "Stiker Kode Produksi",
         "category": "sticker",
@@ -17422,7 +17422,7 @@
         ]
       },
       {
-        "id": "p_239_232_1798073256485",
+        "id": "p_239_232_1798073467909",
         "no": 239,
         "name": "Cling Refil",
         "category": "Operasional & Kebersihan",
@@ -17497,7 +17497,7 @@
         ]
       },
       {
-        "id": "p_240_233_1798073256485",
+        "id": "p_240_233_1798073467909",
         "no": 240,
         "name": "Galon Air",
         "category": "Operasional & Kebersihan",
@@ -17572,7 +17572,7 @@
         ]
       },
       {
-        "id": "p_241_234_1798073256485",
+        "id": "p_241_234_1798073467909",
         "no": 241,
         "name": "Gas 12kg",
         "category": "Operasional & Kebersihan",
@@ -17647,7 +17647,7 @@
         ]
       },
       {
-        "id": "p_242_235_1798073256485",
+        "id": "p_242_235_1798073467909",
         "no": 242,
         "name": "Gas 5,5kg",
         "category": "Operasional & Kebersihan",
@@ -17722,7 +17722,7 @@
         ]
       },
       {
-        "id": "p_243_236_1798073256485",
+        "id": "p_243_236_1798073467909",
         "no": 243,
         "name": "Gas Kaleng",
         "category": "Operasional & Kebersihan",
@@ -17797,7 +17797,7 @@
         ]
       },
       {
-        "id": "p_244_237_1798073256485",
+        "id": "p_244_237_1798073467909",
         "no": 244,
         "name": "Hand Wash",
         "category": "Operasional & Kebersihan",
@@ -17872,7 +17872,7 @@
         ]
       },
       {
-        "id": "p_245_238_1798073256485",
+        "id": "p_245_238_1798073467909",
         "no": 245,
         "name": "Sabun Cuci Piring",
         "category": "Operasional & Kebersihan",
@@ -17947,7 +17947,7 @@
         ]
       },
       {
-        "id": "p_246_239_1798073256485",
+        "id": "p_246_239_1798073467909",
         "no": 246,
         "name": "Sabun Rinso Cair",
         "category": "Operasional & Kebersihan",
@@ -18022,7 +18022,7 @@
         ]
       },
       {
-        "id": "p_247_240_1798073256485",
+        "id": "p_247_240_1798073467909",
         "no": 247,
         "name": "Wipol",
         "category": "Operasional & Kebersihan",
@@ -18097,7 +18097,7 @@
         ]
       },
       {
-        "id": "p_248_241_1798073256485",
+        "id": "p_248_241_1798073467909",
         "no": 248,
         "name": "Cuka Dixi",
         "category": "Operasional & Kebersihan",
@@ -18172,7 +18172,7 @@
         ]
       },
       {
-        "id": "p_249_242_1798073256485",
+        "id": "p_249_242_1798073467909",
         "no": 249,
         "name": "Baking Soda",
         "category": "Operasional & Kebersihan",
