@@ -1,6 +1,6 @@
 {
   "version": "Stock_opname_v14",
-  "exportedAt": "2026-12-24T01:20:52.323Z",
+  "exportedAt": "2026-12-24T01:21:09.552Z",
   "settings": {
     "appTitle": "Stock Opname",
     "theme": "light",
@@ -30,7 +30,7 @@
         "initialStock": 0,
         "physicalStock": 0,
         "inDays": [
-          0,
+          50,
           0,
           0,
           0,
