@@ -1,11 +1,8 @@
 {
-  "version": "stock_opname",
-  "exportedAt": "2026-12-26T16:12:34.305Z",
+  "version": "Stock_opname_v14",
+  "exportedAt": "2026-12-26T16:12:44.510Z",
   "settings": {
     "appTitle": "Stock Opname",
-    "receiptHeaderTitle": "RUMI WAREHOUS",
-    "receiptHeaderSubtitle": "PUSAT",
-    "appFont": "default",
     "theme": "light",
     "density": "normal",
     "titleColorPreset": "default",
@@ -23,7 +20,7 @@
     "Stock Pendukung"
   ],
   "periods": {
-    "stock_opname_pos_2026_12": [
+    "Stock_opname_v14_pos_2026_12": [
       {
         "id": "trx_1798158405704_675",
         "invoiceNo": "TRX-20261225-001",
@@ -81,7 +78,7 @@
         "note": "Palagan"
       }
     ],
-    "stock_opname_2026_12": [
+    "Stock_opname_v14_2026_12": [
       {
         "id": "p_1_0_1798158324136",
         "no": 1,
@@ -126,7 +123,7 @@
         ],
         "outDays": [
           0,
-          100,
+          0,
           0,
           0,
           0,
