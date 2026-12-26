@@ -1,6 +1,6 @@
 {
   "version": "stock_opname",
-  "exportedAt": "2026-12-26T22:57:44.372Z",
+  "exportedAt": "2026-12-26T22:58:30.561Z",
   "settings": {
     "appTitle": "Stock Opname",
     "receiptHeaderTitle": "RUMI WAREHOUS",
@@ -23,6 +23,64 @@
     "Stock Pendukung"
   ],
   "periods": {
+    "stock_opname_pos_2026_12": [
+      {
+        "id": "trx_1798158405704_675",
+        "invoiceNo": "TRX-20261225-001",
+        "dayIdx": 24,
+        "dateLabel": "25 Des 2026",
+        "time": "07.26.45",
+        "items": [
+          {
+            "id": "p_1_0_1798158324136",
+            "no": 1,
+            "name": "Mie Ramen Reguler ( 85gr )",
+            "unit": "Pcs",
+            "price": 2000,
+            "qty": 60
+          }
+        ],
+        "subtotal": 120000,
+        "discount": 0,
+        "total": 120000,
+        "paymentMethod": "Tunai",
+        "paid": 120000,
+        "change": 0,
+        "note": "HOMS"
+      },
+      {
+        "id": "trx_1798158591797_160",
+        "invoiceNo": "TRX-20261225-002",
+        "dayIdx": 24,
+        "dateLabel": "25 Des 2026",
+        "time": "07.29.51",
+        "items": [
+          {
+            "id": "p_1_0_1798158324136",
+            "no": 1,
+            "name": "Mie Ramen Reguler ( 85gr )",
+            "unit": "Pcs",
+            "price": 2000,
+            "qty": 20
+          },
+          {
+            "id": "p_2_1_1798158324136",
+            "no": 2,
+            "name": "Mie Ramen Small ( 60gr )",
+            "unit": "Pcs",
+            "price": 1500,
+            "qty": 30
+          }
+        ],
+        "subtotal": 85000,
+        "discount": 0,
+        "total": 85000,
+        "paymentMethod": "QRIS",
+        "paid": 85000,
+        "change": 0,
+        "note": "Palagan"
+      }
+    ],
     "stock_opname_2026_12": [
       {
         "id": "p_1_0_1798325834808",
